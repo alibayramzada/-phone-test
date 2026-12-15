@@ -328,7 +328,8 @@
         "M11-10"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "authored": true
       }
      ],
      "topics": [
@@ -441,7 +442,8 @@
         "M11-17"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "authored": true
       }
      ],
      "topics": [
@@ -466,7 +468,8 @@
         "M11-18"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "authored": true
       }
      ],
      "topics": [
@@ -522,7 +525,8 @@
         "M11-22"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "authored": true
       }
      ],
      "topics": [
@@ -581,7 +585,8 @@
       "M02-01",
       "M02-02",
       "M02-03",
-      "M02-05"
+      "M02-05",
+      "M12-01"
      ],
      "items": [
       {
@@ -593,6 +598,17 @@
         "M02-05"
        ],
        "note": "",
+       "files": [
+        "x01-01"
+       ]
+      },
+      {
+       "name": "Text to Columns",
+       "lessons": [
+        "M12-01"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "authored": true,
        "files": [
         "x01-01"
        ]
@@ -615,9 +631,7 @@
       "Text to Columns"
      ],
      "evidence": "fayl",
-     "gaps": [
-      "Text to Columns (praktikada var) — ayrıca dərs yoxdur"
-     ],
+     "gaps": [],
      "files": [
       "x01-01",
       "x01-02"
@@ -632,7 +646,9 @@
       "Dərs 2_praktika"
      ],
      "lessons": [
-      "M02-07"
+      "M02-07",
+      "M12-02",
+      "M12-03"
      ],
      "items": [
       {
@@ -641,6 +657,28 @@
         "M02-07"
        ],
        "note": "",
+       "files": [
+        "x02-01"
+       ]
+      },
+      {
+       "name": "Remove Duplicates",
+       "lessons": [
+        "M12-02"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "authored": true,
+       "files": [
+        "x02-01"
+       ]
+      },
+      {
+       "name": "Paste Special",
+       "lessons": [
+        "M12-03"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "authored": true,
        "files": [
         "x02-01"
        ]
@@ -663,10 +701,7 @@
       "Paste Special"
      ],
      "evidence": "fayl",
-     "gaps": [
-      "Remove Duplicates — ayrıca dərs yoxdur",
-      "Paste Special — ayrıca dərs yoxdur"
-     ],
+     "gaps": [],
      "files": [
       "x02-01",
       "x02-02"
@@ -1063,7 +1098,8 @@
        "note": "",
        "files": [
         "x09-05"
-       ]
+       ],
+       "authored": true
       }
      ],
      "refFilesNote": "Bu fayl orijinalda Session 9 qovluğunda tapılıb; Power BI günlərinin datası olması TƏXMİNDİR (Session 10–13 qovluqları boşdur).",
@@ -1100,7 +1136,8 @@
        "note": "",
        "files": [
         "x09-16"
-       ]
+       ],
+       "authored": true
       }
      ],
      "refFilesNote": "Bu fayl orijinalda Session 9 qovluğunda tapılıb; Power BI günlərinin datası olması TƏXMİNDİR (Session 10–13 qovluqları boşdur).",
@@ -1136,7 +1173,8 @@
        "note": "",
        "files": [
         "x09-16"
-       ]
+       ],
+       "authored": true
       }
      ],
      "refFilesNote": "Bu fayl orijinalda Session 9 qovluğunda tapılıb; Power BI günlərinin datası olması TƏXMİNDİR (Session 10–13 qovluqları boşdur).",
@@ -1172,7 +1210,8 @@
        "note": "",
        "files": [
         "x09-16"
-       ]
+       ],
+       "authored": true
       }
      ],
      "refFilesNote": "Bu fayl orijinalda Session 9 qovluğunda tapılıb; Power BI günlərinin datası olması TƏXMİNDİR (Session 10–13 qovluqları boşdur).",
@@ -1455,25 +1494,35 @@
       "Range, zip and enumerate",
       "Task2"
      ],
-     "lessons": [],
+     "lessons": [
+      "M12-04",
+      "M12-05"
+     ],
      "items": [
       {
        "name": "Break, Pass and Continue",
-       "lessons": [],
-       "note": "Dövrlər dərsinə (Session 5) daxildir.",
-       "files": []
+       "lessons": [
+        "M12-04"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "files": [],
+       "authored": true
       },
       {
        "name": "Range, zip and enumerate",
-       "lessons": [],
-       "note": "Dövrlər dərsinə (Session 5) daxildir.",
-       "files": []
+       "lessons": [
+        "M12-05"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "files": [],
+       "authored": true
       },
       {
        "name": "Task2",
        "lessons": [],
-       "note": "",
-       "files": []
+       "note": "Task2 tapşırıqları «Range, zip and enumerate» dərsinin sonunda (aylıq cəm, ən yüksək satışlar, plan-fakt) həll olunur.",
+       "files": [],
+       "authored": false
       }
      ],
      "topics": [
@@ -1592,42 +1641,55 @@
       "Numpy set operations",
       "NumPy task"
      ],
-     "lessons": [],
+     "lessons": [
+      "M12-06",
+      "M12-07",
+      "M12-08"
+     ],
      "items": [
       {
        "name": "Numpy modul ve Array yaradilmasi",
-       "lessons": [],
-       "note": "",
-       "files": []
+       "lessons": [
+        "M12-06"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "files": [],
+       "authored": true
       },
       {
        "name": "Array indeksleshdirme ve slicing",
        "lessons": [],
-       "note": "",
+       "note": "Bu mövzu «Numpy modul ve Array yaradilmasi» dərsində birlikdə izah olunur (Əlavə hazırlanmış material).",
        "files": []
       },
       {
        "name": "Array uzerinde emeliyyatlar",
-       "lessons": [],
-       "note": "",
-       "files": []
+       "lessons": [
+        "M12-07"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "files": [],
+       "authored": true
       },
       {
        "name": "Numpy random ve ufunc",
-       "lessons": [],
-       "note": "",
-       "files": []
+       "lessons": [
+        "M12-08"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "files": [],
+       "authored": true
       },
       {
        "name": "Numpy set operations",
        "lessons": [],
-       "note": "",
+       "note": "Bu mövzu «Numpy random ve ufunc» dərsində izah olunur (Əlavə hazırlanmış material).",
        "files": []
       },
       {
        "name": "NumPy task",
        "lessons": [],
-       "note": "",
+       "note": "Bu mövzu «Numpy random ve ufunc» dərsində izah olunur (Əlavə hazırlanmış material).",
        "files": []
       }
      ],
@@ -1649,36 +1711,45 @@
       "Pandas#4 Filter",
       "Pandas#5 update value"
      ],
-     "lessons": [],
+     "lessons": [
+      "M12-09",
+      "M12-10"
+     ],
      "items": [
       {
        "name": "Pandas#1",
-       "lessons": [],
-       "note": "",
-       "files": []
+       "lessons": [
+        "M12-09"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "files": [],
+       "authored": true
       },
       {
        "name": "Pandas#2 DataFrames and series",
        "lessons": [],
-       "note": "",
+       "note": "Bu mövzu «Pandas#1» dərsində birlikdə izah olunur (Əlavə hazırlanmış material).",
        "files": []
       },
       {
        "name": "Pandas#3 Indexes",
        "lessons": [],
-       "note": "",
+       "note": "Bu mövzu «Pandas#1» dərsində birlikdə izah olunur (Əlavə hazırlanmış material).",
        "files": []
       },
       {
        "name": "Pandas#4 Filter",
-       "lessons": [],
-       "note": "",
-       "files": []
+       "lessons": [
+        "M12-10"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "files": [],
+       "authored": true
       },
       {
        "name": "Pandas#5 update value",
        "lessons": [],
-       "note": "",
+       "note": "Bu mövzu «Pandas#4 Filter» dərsində izah olunur (Əlavə hazırlanmış material).",
        "files": []
       }
      ],
@@ -1703,36 +1774,49 @@
       "Pandas#9 cleaning",
       "Pandas#10 Date"
      ],
-     "lessons": [],
+     "lessons": [
+      "M12-11",
+      "M12-12",
+      "M12-13"
+     ],
      "items": [
       {
        "name": "Pandas#6 addcolrow",
-       "lessons": [],
-       "note": "",
-       "files": []
+       "lessons": [
+        "M12-11"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "files": [],
+       "authored": true
       },
       {
        "name": "Pandas#7 sort_values",
        "lessons": [],
-       "note": "",
+       "note": "Bu mövzu «Pandas#6 addcolrow» dərsində izah olunur (Əlavə hazırlanmış material).",
        "files": []
       },
       {
        "name": "Pandas#8 Grouping",
-       "lessons": [],
-       "note": "",
-       "files": []
+       "lessons": [
+        "M12-12"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "files": [],
+       "authored": true
       },
       {
        "name": "Pandas#9 cleaning",
-       "lessons": [],
-       "note": "",
-       "files": []
+       "lessons": [
+        "M12-13"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "files": [],
+       "authored": true
       },
       {
        "name": "Pandas#10 Date",
        "lessons": [],
-       "note": "",
+       "note": "Bu mövzu «Pandas#9 cleaning» dərsində izah olunur (Əlavə hazırlanmış material).",
        "files": []
       }
      ],
@@ -1757,36 +1841,41 @@
       "#4",
       "#5 Linespace"
      ],
-     "lessons": [],
+     "lessons": [
+      "M12-14"
+     ],
      "items": [
       {
        "name": "Matplotlib#1 linechart",
-       "lessons": [],
-       "note": "",
-       "files": []
+       "lessons": [
+        "M12-14"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "files": [],
+       "authored": true
       },
       {
        "name": "#2 barchart",
        "lessons": [],
-       "note": "",
+       "note": "«sütun» «Matplotlib#1 linechart» dərsində izah olunur (Əlavə hazırlanmış material).",
        "files": []
       },
       {
        "name": "#3 Piechart",
        "lessons": [],
-       "note": "",
+       "note": "«dairə» «Matplotlib#1 linechart» dərsində izah olunur (Əlavə hazırlanmış material).",
        "files": []
       },
       {
        "name": "#4",
        "lessons": [],
-       "note": "",
+       "note": "Orijinal notebook-un məzmunu təsdiqlənməyib; bu mövzu üçün dərs yazılmayıb.",
        "files": []
       },
       {
        "name": "#5 Linespace",
        "lessons": [],
-       "note": "",
+       "note": "«linspace» «Matplotlib#1 linechart» dərsində izah olunur (Əlavə hazırlanmış material).",
        "files": []
       }
      ],
@@ -1812,43 +1901,57 @@
       "Students performance in exams",
       "netflix_titles"
      ],
-     "lessons": [],
+     "lessons": [
+      "M12-15",
+      "M12-16"
+     ],
      "items": [
       {
        "name": "#6 Hist",
-       "lessons": [],
-       "note": "",
-       "files": []
+       "lessons": [
+        "M12-15"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "files": [],
+       "authored": true
       },
       {
        "name": "#7 scatterplot",
        "lessons": [],
-       "note": "",
+       "note": "Bu mövzu «#6 Hist» dərsində izah olunur (Əlavə hazırlanmış material).",
        "files": []
       },
       {
        "name": "#8 Time",
        "lessons": [],
-       "note": "",
+       "note": "Bu mövzu «#6 Hist» dərsində izah olunur (Əlavə hazırlanmış material).",
        "files": []
       },
       {
        "name": "#9",
        "lessons": [],
-       "note": "",
+       "note": "Orijinal notebook boşdur; dərs yazılmayıb.",
        "files": []
       },
       {
        "name": "Students performance in exams",
        "lessons": [],
-       "note": "",
+       "note": "Orijinalda yalnız notebook var, CSV faylı ZIP-də yoxdur; əvəzinə aşağıdakı mini-layihə (öz uydurma datası ilə) hazırlanıb.",
        "files": []
       },
       {
        "name": "netflix_titles",
        "lessons": [],
-       "note": "",
+       "note": "Orijinalda yalnız notebook var, CSV faylı ZIP-də yoxdur; əvəzinə aşağıdakı mini-layihə (öz uydurma datası ilə) hazırlanıb.",
        "files": []
+      },
+      {
+       "name": "Mini-layihə: Mini Market satış analizi (Pandas + Matplotlib)",
+       "lessons": [
+        "M12-16"
+       ],
+       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "authored": true
       }
      ],
      "folder": "Session 12 - 13",
@@ -2062,5 +2165,73 @@
    "path": "practice/excel/x09-19.xlsx",
    "size": 186707
   }
- }
+ },
+ "authoredLessons": [
+  "M10-01",
+  "M10-02",
+  "M10-03",
+  "M10-04",
+  "M10-05",
+  "M10-06",
+  "M10-07",
+  "M10-08",
+  "M10-09",
+  "M10-10",
+  "M10-11",
+  "M10-12",
+  "M11-10",
+  "M11-17",
+  "M11-18",
+  "M11-22",
+  "M12-01",
+  "M12-02",
+  "M12-03",
+  "M12-04",
+  "M12-05",
+  "M12-06",
+  "M12-07",
+  "M12-08",
+  "M12-09",
+  "M12-10",
+  "M12-11",
+  "M12-12",
+  "M12-13",
+  "M12-14",
+  "M12-15",
+  "M12-16"
+ ],
+ "extraGroups": [
+  {
+   "title": "Data Analytics əsasları (kurslardan əvvəlki giriş)",
+   "course": "Ümumi",
+   "lessons": [
+    "M01-01",
+    "M01-02",
+    "M01-03",
+    "M01-04",
+    "M01-05",
+    "M01-06",
+    "M01-07",
+    "M01-08"
+   ]
+  },
+  {
+   "title": "Excel kursu üçün əlavə dərslər",
+   "course": "Data Analytics with Excel & Power BI",
+   "lessons": [
+    "M03-06",
+    "M03-12",
+    "M03-13",
+    "M03-14"
+   ]
+  },
+  {
+   "title": "Python kursu üçün əlavə dərslər",
+   "course": "Data Analytics with Python",
+   "lessons": [
+    "M05-12",
+    "M05-13"
+   ]
+  }
+ ]
 }
