@@ -1,16 +1,16 @@
 {
- "appVersion": "0.6.0",
- "buildVersion": "25d9686d9c5f",
+ "appVersion": "0.8.0",
+ "buildVersion": "32c2be7ff432",
  "files": [
   {
    "path": "app.config.json",
-   "size": 739,
-   "sha256": "ce5db574a5b98369b9a33e23b643fc6808a97fde9bea7a7ee742f1028a761e9a"
+   "size": 1056,
+   "sha256": "3930bb02e2b03bb12e6284e3471889fd4aff3274a1c62c0a4f1ce5d149d2d8b6"
   },
   {
    "path": "assets/lab-py.js",
-   "size": 2871,
-   "sha256": "8b82e906e9a451e3f45f22c5ecd4a84500b5bddecd629a312b1520f01cebdbc0"
+   "size": 3026,
+   "sha256": "55ccb5042c2f3448eaccfd7bb7a0bd81c39be39e9ddb59756ee7be058781820a"
   },
   {
    "path": "assets/lab-sql.js",
@@ -18,44 +18,44 @@
    "sha256": "486af137512bf483b34e6be18d0c9e7ab9ec2636f070d8bf313bee96724505f9"
   },
   {
-   "path": "assets/main-7a96ea76.js",
-   "size": 280875,
-   "sha256": "7a96ea7637e49b14cc8c8c9d231603f7e6717ef640bc3614bd44d3d419ad9bb5"
+   "path": "assets/main-76c598d7.js",
+   "size": 337998,
+   "sha256": "76c598d73c9f57f2eb2661f1730239273b7015df3e2f3a4e71359583e00c36ab"
   },
   {
-   "path": "assets/styles-ab208956.css",
-   "size": 11667,
-   "sha256": "ab208956788ab75dc7c83823c982cef6d11ecca72195ee63c321fe5cf543b7e2"
+   "path": "assets/styles-ba1f5942.css",
+   "size": 21081,
+   "sha256": "ba1f5942896a7103d45d36a1aef884da5b81d3bda538c123387b71f05ad06225"
   },
   {
    "path": "build-info.json",
    "size": 187,
-   "sha256": "508d0b2915aef59aa082daecb578779bc49de812bc32fa07bbbfe51b139cb222"
+   "sha256": "e450e5b057db8228734920cc65fefbb08e234f4dee7768e7b945fd6534ed141a"
   },
   {
    "path": "content/M01.json",
-   "size": 185870,
-   "sha256": "eb922525a6433416346ccb28d34d10b6007e7684248a1cff16d411fe9701ce28"
+   "size": 158844,
+   "sha256": "ea0bfc542888973130b0d71667a6775761cf654ab12ce8d9ce63a2d345dce235"
   },
   {
    "path": "content/M02.json",
-   "size": 299049,
-   "sha256": "0054b1799c9ff5787e016856b1f01dbf0c8ae560be600abc79ccbb21da4ae49e"
+   "size": 245626,
+   "sha256": "66eeae5a97b99d708f17f6c4f93e688f39891993e0d69b1514b0c42bcd28836e"
   },
   {
    "path": "content/M03.json",
-   "size": 259597,
-   "sha256": "3feb3a104e713613be57859907ab6090a45537ac3f2ce49cafbbf16b9b21cc7b"
+   "size": 214943,
+   "sha256": "28072a9927881352300abe43909f6b85599e16b10149f58bca0af27cb43bb35c"
   },
   {
    "path": "content/M04.json",
-   "size": 399959,
-   "sha256": "6ee387921dc92d67a26185ad0dfa1a4c698bf8cdc45403b7f6c9d030423486ef"
+   "size": 345215,
+   "sha256": "955232108123375f1d3511c86acd190e9653ea49ba6a48d406ed8ce2556c7ad9"
   },
   {
    "path": "content/M05.json",
-   "size": 436651,
-   "sha256": "6e894b96d798513caa2937e215aac6bf2c00373fcf1d1938e5248c745bdb7b3d"
+   "size": 384624,
+   "sha256": "6ad64a07fba0e82b181c5f572abee0269e1282e9b4519018d9832d85792c11f0"
   },
   {
    "path": "content/M10.json",
@@ -68,14 +68,19 @@
    "sha256": "977d9ca17d01027dfae52f133e9f285795b97322dfea62e5a35b0514e3807449"
   },
   {
+   "path": "content/M12.json",
+   "size": 163175,
+   "sha256": "b12d81cab51b05827b3bbb2676c8e12f3e0bb05e599b9ed8463ce7bd41127bad"
+  },
+  {
    "path": "content/curriculum.json",
-   "size": 41784,
-   "sha256": "6de36a748024cfeb0ff1db2007fa6a781f11909f2ddf6154937345e2d444b2d8"
+   "size": 47838,
+   "sha256": "7ed5283b7f19691c75024b574eec4ec0bb27bc55c1af6a3cbafb23c2650bc338"
   },
   {
    "path": "content/index.json",
-   "size": 11134,
-   "sha256": "8c31ce70f500e7c8d89e7a7397b71beec960056566aefa5ddc0e4a6d8ec10964"
+   "size": 12997,
+   "sha256": "6e75cf7bf3f25ff682fa146d31e7340f7845f0dc76a59850fb84ad10657cc5ba"
   },
   {
    "path": "datasets/D01_mini_retail.sql",
@@ -135,7 +140,7 @@
   {
    "path": "index.html",
    "size": 1173,
-   "sha256": "32d777e8e3522c6ea0adfcc318ec970caf40f31f5ce00035fd44da30e427d87b"
+   "sha256": "52df6bc81ba3d7f728388e66933eec031255b0585417d63ccc401991475680e5"
   },
   {
    "path": "manifest.webmanifest",
@@ -348,8 +353,8 @@
   },
   {
    "path": "sw.js",
-   "size": 2794,
-   "sha256": "0bb844bac3b5ba635765f484f4eb841f0b01e93b70f1be3eb39c4077c6659183"
+   "size": 2813,
+   "sha256": "3aaada4454dd815aed986065c41d40b96bf2d719ed1e0d16766462010e789de4"
   },
   {
    "path": "yoxla.html",

@@ -6,14 +6,24 @@
     "founder": "Ali Bayramzade"
   },
   "app": {
-    "version": "0.6.0",
+    "version": "0.8.0",
     "stage": "MVP-2 (yenidən qurulma)",
-    "schemaVersion": 1
+    "schemaVersion": 2
   },
   "storage": {
     "dbName": "ab_academy",
-    "dbVersion": 1,
+    "dbVersion": 2,
     "legacyDbName": "bb_academy"
+  },
+  "exams": {
+    "passPercent": 70,
+    "plans": {
+      "sql": { "questions": 40, "minutes": 60 },
+      "excel": { "questions": 30, "minutes": 45 },
+      "powerbi": { "questions": 25, "minutes": 40 },
+      "python": { "questions": 30, "minutes": 45 },
+      "mixed": { "questions": 40, "minutes": 60 }
+    }
   },
   "backup": {
     "format": "ab-academy-backup/1",
