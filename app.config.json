@@ -1,0 +1,27 @@
+{
+  "brand": {
+    "name": "BY BAYRAMZADA — DATA ANALYTICS ACADEMY",
+    "short": "BB Academy",
+    "slogan": "LEARN. PRACTICE. ANALYZE. MASTER.",
+    "founder": "Ali Bayramzade"
+  },
+  "app": {
+    "version": "0.2.1",
+    "stage": "MVP-2",
+    "schemaVersion": 1
+  },
+  "storage": {
+    "dbName": "bb_academy",
+    "dbVersion": 1
+  },
+  "backup": {
+    "format": "bb-academy-backup/1",
+    "maxBytes": 5242880,
+    "reminderDays": 7
+  },
+  "pins": {
+    "pyodide": "314.0.8",
+    "sqliteWasm": "3.55.0-build1",
+    "note": "Müvəqqəti pinlər; laboratoriyalar bunları ilk istifadədə cdn.jsdelivr.net-dən yükləyir və keşləyir"
+  }
+}

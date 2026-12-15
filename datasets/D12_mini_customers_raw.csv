@@ -1,0 +1,41 @@
+customer_id,full_name,city,phone,email,reg_date,status
+C030,  AYNUR HACIYEVA ,baki,+994 55 109 67 07,AYNUR30@MAIL.EXAMPLE,2023-03-09,aktiv
+C036,  AYSEL QULIYEV ,Şəki ,+994558821770,aysel36@mail.example,02.09.2023,aktiv
+C023,Murad Əliyev,Lənkəran,0557030582,murad23@mail.example,11.09.2023,aktiv
+C031,orxan nəsirov,Şəki,0552410400,orxan31@mail.example,2023-03-25,aktiv
+C003,Samir Cəfərov,Lənkəran ,0557577836,samir3@mail.example,19.07.2023,aktiv
+C031,orxan nəsirov,Şəki,0552410400,orxan31@mail.example,2023-03-25,aktiv
+C035,Vüsal Əliyev,Bakı,0556529458,VÜSAL35@MAIL.EXAMPLE,2023-03-01,aktiv
+C009,Rəşad İsmayılov,SUMQAYIT,055-773-27-18,resad9@mail.example,10.06.2023,aktiv
+C033,Tural İsmayılov,Lənkəran ,055-387-51-64,tural33@mail.example,07.11.2023,aktiv
+C018,  AYSEL HACIYEVA ,lenkeran,+994 55 934 51 59,aysel18@mail.example,2023-08-10,aktiv
+C026,Səbinə  Hüseynova,Şəki,+994 55 740 20 82,sebine26@mail.example,02.11.2023,aktiv
+C010,Nərmin Səfərova,Bakı,+994 55 275 94 12,NERMIN10@MAIL.EXAMPLE,2023-02-22,aktiv
+C028,Nərmin Məmmədova,Lənkəran,+994554504239,,2023-02-16,aktiv
+C016,Leyla Məmmədova,Şəki,+994552944025,leyla16@mail.example,16.06.2023,aktiv
+C015,Tural Cəfərov, Bakı,0552318119,TURAL15@MAIL.EXAMPLE,2023-12-06,aktiv
+C022,Nigar Səfərova,Gəncə,+994 55 638 91 20,nigar22@mail.example,2023-12-22,aktiv
+C027,Rəşad Cəfərov,Gence,0557875808,resad27@mail.example,2023-09-14,aktiv
+C001,elçin rzayev,Şəki,055-839-82-75,elçin1@mail.example,2023-11-26,passiv
+C020,Günay  Babayeva,Bakı,+994556540722,GÜNAY20@MAIL.EXAMPLE,2023-04-02,aktiv
+C005,Murad Qasımov,Bakı,055-417-50-83,MURAD5@MAIL.EXAMPLE,2023-07-01,aktiv
+C012,  AYNUR QULIYEV ,GƏNCƏ,+994557245149,aynur12@mail.example,2023-11-27,aktiv
+C025,cavid rzayev,Bakı,055-519-63-97,CAVID25@MAIL.EXAMPLE,2023-10-03,passiv
+C017,Vüsal Qasımov,Gəncə,055-485-16-99,vüsal17@mail.example,2023-10-22,aktiv
+C019,elçin nəsirov,Sumqayıt,0553685192,,20.01.2023,aktiv
+C032,Ləman  Babayeva,Gəncə,+994554350454,leman32@mail.example,2023-08-19,aktiv
+C034,Leyla Səfərova,Sumqayıt,+994 55 621 76 06,leyla34@mail.example,2023-12-05,passiv
+C007,cavid nəsirov,Gəncə,0558539279,,2023-06-01,aktiv
+C013,orxan rzayev,Lənkəran,055-840-58-17,orxan13@mail.example,08.02.2023,aktiv
+C024,  FIDAN QULIYEV ,SUMQAYIT,+994554604714,fidan24@mail.example,2023-04-22,aktiv
+C014,Ləman  Hüseynova,Sumqayıt,+994 55 646 68 42,leman14@mail.example,2023-08-01,passiv
+C005,Murad Qasımov,Bakı,055-417-50-83,MURAD5@MAIL.EXAMPLE,2023-07-01,aktiv
+C014,Ləman  Hüseynova ,Sumqayıt,+994 55 646 68 42,leman14@mail.example,2023-08-01,passiv
+C004,Nigar Məmmədova,Sumqayıt,+994559348512,nigar4@mail.example,2023-03-22,aktiv
+C029,Kamran Qasımov,Sumqayıt,055-661-54-87,kamran29@mail.example,19.12.2023,aktiv
+C002,Günay  Hüseynova,Gəncə,+994 55 296 60 78,günay2@mail.example,2023-06-25,aktiv
+C021,Samir İsmayılov,Şəki ,055-360-52-07,samir21@mail.example,2023-11-24,aktiv
+C006,  FIDAN HACIYEVA ,Şəki ,+994 55 437 38 64,fidan6@mail.example,09.09.2023,aktiv
+C011,Kamran Əliyev,Şəki,0555061344,kamran11@mail.example,tarix yoxdur,passiv
+C008,Səbinə  Babayeva,Lənkəran,+994551825714,sebine8@mail.example,2023-06-05,aktiv
+C023,Murad Əliyev,Lənkəran,0557030582,murad23@mail.example,11.09.2023,aktiv
