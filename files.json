@@ -1,11 +1,11 @@
 {
- "appVersion": "0.2.1",
- "buildVersion": "122f6be1de9e",
+ "appVersion": "0.6.0",
+ "buildVersion": "25d9686d9c5f",
  "files": [
   {
    "path": "app.config.json",
-   "size": 645,
-   "sha256": "b12b083e4f7be6932df076ff5495141d3a4bf0f048b390a662c8a8c17c30694a"
+   "size": 739,
+   "sha256": "ce5db574a5b98369b9a33e23b643fc6808a97fde9bea7a7ee742f1028a761e9a"
   },
   {
    "path": "assets/lab-py.js",
@@ -14,53 +14,68 @@
   },
   {
    "path": "assets/lab-sql.js",
-   "size": 2669,
-   "sha256": "552c6551f1d4c2cd06208e89721b9316dba5639d3fecaebad07f99e5018418da"
+   "size": 2934,
+   "sha256": "486af137512bf483b34e6be18d0c9e7ab9ec2636f070d8bf313bee96724505f9"
   },
   {
-   "path": "assets/main-bdee80a6.js",
-   "size": 265484,
-   "sha256": "bdee80a660058a30f21df863799aaad0645e6e31c4612fad2876ad89ce77b400"
+   "path": "assets/main-7a96ea76.js",
+   "size": 280875,
+   "sha256": "7a96ea7637e49b14cc8c8c9d231603f7e6717ef640bc3614bd44d3d419ad9bb5"
   },
   {
-   "path": "assets/styles-296859d0.css",
-   "size": 5481,
-   "sha256": "296859d0aec07d112dfe7a87c5b5eb962fa1468bec36b1fe8d0349e6d7e7381f"
+   "path": "assets/styles-ab208956.css",
+   "size": 11667,
+   "sha256": "ab208956788ab75dc7c83823c982cef6d11ecca72195ee63c321fe5cf543b7e2"
   },
   {
    "path": "build-info.json",
-   "size": 168,
-   "sha256": "f1ef3a1ed3f54c5a8d36aa764c73905ceb236fe9ba62bb67f4a4f10549e8c4a6"
+   "size": 187,
+   "sha256": "508d0b2915aef59aa082daecb578779bc49de812bc32fa07bbbfe51b139cb222"
   },
   {
    "path": "content/M01.json",
-   "size": 165185,
-   "sha256": "a66bb3ddc2e6c06e0b1730048c1b4d7172d985b0f1c54d051ad2bb168c0323b8"
+   "size": 185870,
+   "sha256": "eb922525a6433416346ccb28d34d10b6007e7684248a1cff16d411fe9701ce28"
   },
   {
    "path": "content/M02.json",
-   "size": 256699,
-   "sha256": "7f5f182d32af84a95a75df83cb3988ee85d0e8d8710a569793ab19b70e812266"
+   "size": 299049,
+   "sha256": "0054b1799c9ff5787e016856b1f01dbf0c8ae560be600abc79ccbb21da4ae49e"
   },
   {
    "path": "content/M03.json",
-   "size": 225221,
-   "sha256": "f8c51daff6aa96d03d16d006d44563d286c4a8f1a3b74103e312cc8e4e075ff6"
+   "size": 259597,
+   "sha256": "3feb3a104e713613be57859907ab6090a45537ac3f2ce49cafbbf16b9b21cc7b"
   },
   {
    "path": "content/M04.json",
-   "size": 356746,
-   "sha256": "1615819b6e8699c897e9871968102772c59f30af1cfd70bb5164bceff1b0daa3"
+   "size": 399959,
+   "sha256": "6ee387921dc92d67a26185ad0dfa1a4c698bf8cdc45403b7f6c9d030423486ef"
   },
   {
    "path": "content/M05.json",
-   "size": 393853,
-   "sha256": "b000cddb7f4e325e1e0ff1abe420705f0e2520cc92a3d2d72a7c37825480aa83"
+   "size": 436651,
+   "sha256": "6e894b96d798513caa2937e215aac6bf2c00373fcf1d1938e5248c745bdb7b3d"
+  },
+  {
+   "path": "content/M10.json",
+   "size": 44345,
+   "sha256": "f8c32ba1b746d4d1ca4d4584bd3d65f808e6f5bbc826ae8de49d4acacbc8252b"
+  },
+  {
+   "path": "content/M11.json",
+   "size": 277994,
+   "sha256": "977d9ca17d01027dfae52f133e9f285795b97322dfea62e5a35b0514e3807449"
+  },
+  {
+   "path": "content/curriculum.json",
+   "size": 41784,
+   "sha256": "6de36a748024cfeb0ff1db2007fa6a781f11909f2ddf6154937345e2d444b2d8"
   },
   {
    "path": "content/index.json",
-   "size": 1145,
-   "sha256": "f10cb512ea943e8fd1f5ae3c481e2401f0846a02d8d1811f86eb0d65ea1e6e4c"
+   "size": 11134,
+   "sha256": "8c31ce70f500e7c8d89e7a7397b71beec960056566aefa5ddc0e4a6d8ec10964"
   },
   {
    "path": "datasets/D01_mini_retail.sql",
@@ -83,14 +98,19 @@
    "sha256": "7c90e96684218639e45054be0aae93c83d27829fef342a094f86254df7eb0dab"
   },
   {
+   "path": "datasets/HR_schema_sqlite.sql",
+   "size": 22016,
+   "sha256": "e3c9d1e04e264ce0d75a3b109d55cd374c1281a4677848f224be1428895d0bf1"
+  },
+  {
    "path": "datasets/M04_D12_cedvelleri.sql",
    "size": 12490,
    "sha256": "85ec402c388bf75bf4363742b671bc9650dca54cbdf77628f0373df71cf239f7"
   },
   {
    "path": "datasets/index.json",
-   "size": 622,
-   "sha256": "704a9d416e3f503057b5246d14489d1c9e46c9cf82a5297dcd789aa8b82bbb0a"
+   "size": 744,
+   "sha256": "1b2385a012d31e78126fc8d7ff636b059fb05ad96d53d85a8a0e0abb5faf6e5b"
   },
   {
    "path": "icons/icon-180.png",
@@ -114,18 +134,222 @@
   },
   {
    "path": "index.html",
-   "size": 1187,
-   "sha256": "5741c023103a58836253f28c291ef7d2fe8097d25b98ab4730797ab322fe07a8"
+   "size": 1173,
+   "sha256": "32d777e8e3522c6ea0adfcc318ec970caf40f31f5ce00035fd44da30e427d87b"
   },
   {
    "path": "manifest.webmanifest",
-   "size": 614,
-   "sha256": "0e2c1ddda77ad88f8c557468fee103be9661a55aaaf92843f81b85ed17f0548a"
+   "size": 681,
+   "sha256": "10d983816d9ad97409d7ea53b7e0da08637f8156189929a56cf48924e5024297"
+  },
+  {
+   "path": "practice/excel/x01-01.xlsx",
+   "size": 54485,
+   "sha256": "d631a7da876387f3ea0f7a73dc7ad637102c1529b350fee7c51394411e739a91",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x01-02.xlsx",
+   "size": 39119,
+   "sha256": "542b19203924c7980d453686fd0f72ce0b305502e6f7c942a55cf9ac993cb076",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x02-01.xlsx",
+   "size": 33688,
+   "sha256": "53e10e17cbbbfa9ed7c24808a726ed9f008d93c2e805b7a0daaaa7178c5bacf6",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x02-02.xlsx",
+   "size": 119715,
+   "sha256": "a894c4107726332e1f559b503222ef27c7f676673ca7a66e54ec13a61a000aa1",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x03-01.xlsx",
+   "size": 29076,
+   "sha256": "9e2416ecd22198d8f19448d9b93afe2515d2eb69f8bac2112b875a839a4ce5da",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x03-02.xlsx",
+   "size": 150208,
+   "sha256": "ad28c0e46f39da2dbbe41faa5d646eca4b5bc9f78a4d04911e52d84d6fd017e4",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x04-01.xlsx",
+   "size": 117490,
+   "sha256": "a2a40af32db588854e2e322a7936e7e238c79eeef5a81e3c79d2519d0e08a202",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x04-02.xlsx",
+   "size": 154554,
+   "sha256": "dbb3889ca0de3dd1635912d3dd25802e4125ad1f4a79f433e5d770c5177219af",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x05-01.xlsx",
+   "size": 109984,
+   "sha256": "b99a5ce32c642cc0fea60b66e30b4c1eef323cdf57888eba799f5e31dc696ab3",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x05-02.xlsx",
+   "size": 165899,
+   "sha256": "f418262b9aa0688df5148a529e7e57b9522311eb31bec4bfa338214e2fddd391",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x06-01.xlsx",
+   "size": 15754,
+   "sha256": "06d2d74f8653a6978a2ec894d5bf76e04664640c937483d2cb50c5b1fca684ee",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x06-02.xlsx",
+   "size": 26319,
+   "sha256": "7bbf321703fa0d4caabf170aecf88da4621a6fa694f282a420b89720459e4bd5",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x07-01.xlsx",
+   "size": 14184,
+   "sha256": "de993512472602efcb076eae2e014c7f356c756e01f4249a36927579042ead54",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x08-01.xlsx",
+   "size": 27804,
+   "sha256": "244582427f33a7ec6685af2718455a23ac76e4b6b639379626ca40240a5c8249",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x08-02.xlsx",
+   "size": 15078,
+   "sha256": "f1fd648fedaada0a7472f093a3c984377908ba30a24a47ae3ca41558fbe0118e",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-01.docx",
+   "size": 17240,
+   "sha256": "e05449e6011ce0fb5d488927902a175b248124055dc3c5c2b33820f638245017",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-02.xlsx",
+   "size": 25647,
+   "sha256": "5602963e6c5fdd08b597a94097307d81f7c7c5403ade276b6a9bacefa24ecaea",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-03.xlsx",
+   "size": 186340,
+   "sha256": "377b130b24f1e98c798d942d75dc1cb7c0654de0bcee53c2817fe2ce12d798e1",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-04.xlsx",
+   "size": 69162,
+   "sha256": "82210430e8a50d5b9a4bcc8f5cd547d623305085bc98e171b0a46db81e9e992c",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-05.xlsx",
+   "size": 5542332,
+   "sha256": "d1519e4dc77042f8375607abfc8f71b5916d8117b97322238a9a61f2f0792589",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-06.xlsx",
+   "size": 9259,
+   "sha256": "49129ca7563b4318c75de9ba0815c727e02b75e2c324b5222583f1fcd78b5963",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-07.xlsx",
+   "size": 33195,
+   "sha256": "6706d8a30a5cf2f1eeb6d329b9356e8a6594f65eb975e7cf0564ace463049609",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-08.xlsx",
+   "size": 32416,
+   "sha256": "cde7ffc1163a5cb12c1943be9c3799e6f49b2f75d3d492774d0fddaecbdbc1e6",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-09.xlsx",
+   "size": 132107,
+   "sha256": "bb349633512d091dc6ec38b3c0468893ee659b84ccb4ed434c73bbcb7019c4b6",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-10.xlsx",
+   "size": 15254,
+   "sha256": "5f0475557d510d818573625404157a1c9046c9645a540729d21ed3a3046bba15",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-11.xlsx",
+   "size": 15282,
+   "sha256": "15747147bd3f15ecbd06b806804a1c6d3a5ef2b3b1d3e961ad4e78ae726ca370",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-12.xlsx",
+   "size": 11051,
+   "sha256": "fa7c5b5edcc53a8ddef2f4065bd1c43941bf347d04c589dcad3f8f4dd04f7ef8",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-13.xlsx",
+   "size": 129221,
+   "sha256": "4f0a9978033d4d37152ebfa40e06bdc3102676d0a1fedd952d46413c92dc2c76",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-14.xlsx",
+   "size": 151520,
+   "sha256": "98087fc56a5cb23a71a51d64c1ba3cfe865069c642c32184b3b8f651dad00121",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-15.xlsx",
+   "size": 186925,
+   "sha256": "c71c0e5a3d6e2d037b65f0b6611e0d6da51773348155506b66db8b762336030b",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-16.xlsx",
+   "size": 6698437,
+   "sha256": "fa5273f7b2a8e3853a14eefd95f191589f1a98a64632ff2f82c41156424423b2",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-17.xlsx",
+   "size": 186304,
+   "sha256": "a17e536aef1b4a9ec862e5a55b9870fd9c0550db12ae1476795f79014c9ff3bd",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-18.xlsx",
+   "size": 186565,
+   "sha256": "7eca70afbaaf04223e31fc3af064e619ae58bb22de3fdc0c9b13f84df3c1125b",
+   "lazy": true
+  },
+  {
+   "path": "practice/excel/x09-19.xlsx",
+   "size": 186707,
+   "sha256": "59b0e8808850fa3d5b2baeab4fcab2295e4a3024713f89b3e9f83fcf73ffacc1",
+   "lazy": true
   },
   {
    "path": "sw.js",
-   "size": 2665,
-   "sha256": "bf3ac0e3eb6fbc43ec9f1d52d7fb23b9ca071f272d66b12eceef4d7f907760b7"
+   "size": 2794,
+   "sha256": "0bb844bac3b5ba635765f484f4eb841f0b01e93b70f1be3eb39c4077c6659183"
   },
   {
    "path": "yoxla.html",
@@ -134,8 +358,8 @@
   },
   {
    "path": "yoxla.js",
-   "size": 2755,
-   "sha256": "60082385da71174fd1380f3555fd8c4f40f1f772ed42d3b5d667a8167e6235d2"
+   "size": 2845,
+   "sha256": "84479828ef88fe9153a0f18b618df804bca9de1c701988bfc1f9f420660443a2"
   }
  ]
 }

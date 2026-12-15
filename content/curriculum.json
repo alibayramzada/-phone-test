@@ -1,0 +1,2066 @@
+{
+ "course": "Data Analytics & Generative AI",
+ "brand": "BAYRAMZADA ACADEMY",
+ "courses": [
+  {
+   "id": "sql",
+   "title": "Data Analytics with SQL",
+   "accent": "sql",
+   "intro": "SQL kursu: HR Schema üzərində sorğulardan analitik funksiyalara qədər. Texniki terminlər orijinal ingiliscə saxlanılır.",
+   "sessions": [
+    {
+     "n": 1,
+     "title": "Session 1 - SQL intro",
+     "subtitle": "",
+     "original": [
+      "SQL_intro"
+     ],
+     "lessons": [
+      "M04-01",
+      "M11-01"
+     ],
+     "items": [
+      {
+       "name": "SQL_intro",
+       "lessons": [
+        "M04-01",
+        "M11-01"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "SQL intro (slayd)"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 2,
+     "title": "Session 2 - Data Retrieving & Restricting and Sorting Data",
+     "subtitle": "",
+     "original": [
+      "Retrieving Data",
+      "Restricting Data",
+      "Sorting Data",
+      "Tasks və Solutions"
+     ],
+     "lessons": [
+      "M04-02",
+      "M04-03",
+      "M04-04",
+      "M04-05",
+      "M04-06",
+      "M04-15",
+      "M11-02"
+     ],
+     "items": [
+      {
+       "name": "Retrieving Data",
+       "lessons": [
+        "M04-02"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Restricting Data",
+       "lessons": [
+        "M04-03",
+        "M04-04",
+        "M04-05"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Sorting Data",
+       "lessons": [
+        "M04-06",
+        "M04-15"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Tasks və Solutions",
+       "lessons": [
+        "M11-02"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Retrieving/Restricting/Sorting + 16 tapşırıq və həll faylları"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 3,
+     "title": "Session 3 - Single row functions",
+     "subtitle": "",
+     "original": [
+      "Single row functions (Code Samples)"
+     ],
+     "lessons": [
+      "M04-07",
+      "M04-08",
+      "M11-03"
+     ],
+     "items": [
+      {
+       "name": "Single row functions (Code Samples)",
+       "lessons": [
+        "M04-07",
+        "M04-08",
+        "M11-03"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Single row functions (Oracle kod nümunələri)"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 4,
+     "title": "Session 4 - Single row functions 2",
+     "subtitle": "",
+     "original": [
+      "Single row functions 2 (Code Samples)"
+     ],
+     "lessons": [
+      "M04-09"
+     ],
+     "items": [
+      {
+       "name": "Single row functions 2 (Code Samples)",
+       "lessons": [
+        "M04-09"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Single row functions 2 — fayl Session 3 ilə eynidir"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 5,
+     "title": "Session 5 - Conversion functions & Conditional expressions",
+     "subtitle": "",
+     "original": [
+      "Conversion functions",
+      "Conditional expressions",
+      "Tasks və Solutions"
+     ],
+     "lessons": [
+      "M04-10",
+      "M04-11",
+      "M04-12",
+      "M11-04"
+     ],
+     "items": [
+      {
+       "name": "Conversion functions",
+       "lessons": [
+        "M04-10"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Conditional expressions",
+       "lessons": [
+        "M04-11",
+        "M04-12"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Tasks və Solutions",
+       "lessons": [
+        "M11-04"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Conversion & Conditional + 6 tapşırıq"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 6,
+     "title": "Session 6 - Group functions and Grouping data",
+     "subtitle": "",
+     "original": [
+      "Group functions",
+      "Tasks və Solutions"
+     ],
+     "lessons": [
+      "M04-13",
+      "M04-14",
+      "M11-05"
+     ],
+     "items": [
+      {
+       "name": "Group functions",
+       "lessons": [
+        "M04-13",
+        "M04-14"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Tasks və Solutions",
+       "lessons": [
+        "M11-05"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Group functions + 10 tapşırıq (orijinal 2-ci həll səhvdir)"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 7,
+     "title": "Session 7 - Joins 1",
+     "subtitle": "",
+     "original": [
+      "SQL_Joins"
+     ],
+     "lessons": [
+      "M11-06",
+      "M11-07"
+     ],
+     "items": [
+      {
+       "name": "SQL_Joins",
+       "lessons": [
+        "M11-06",
+        "M11-07"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "JOIN (SQL_Joins PDF)"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 8,
+     "title": "Session 8 - Joins 2",
+     "subtitle": "",
+     "original": [
+      "SQL_Joins",
+      "Joins part 1"
+     ],
+     "lessons": [
+      "M11-08",
+      "M11-09"
+     ],
+     "items": [
+      {
+       "name": "SQL_Joins",
+       "lessons": [],
+       "note": "Session 7-dəki faylla eynidir; mövzu orada keçilir.",
+       "files": []
+      },
+      {
+       "name": "Joins part 1",
+       "lessons": [
+        "M11-08",
+        "M11-09"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "SQL_Joins (Session 7-dəki PDF ilə eyni) + Joins part 1: ON, çoxlu JOIN, məhdudlaşdırma"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 9,
+     "title": "Session 9 - Praktiki sessiya (Material yoxdur)",
+     "subtitle": "",
+     "original": [],
+     "lessons": [
+      "M04-16",
+      "M11-10"
+     ],
+     "items": [
+      {
+       "name": "Session 9 - Praktiki sessiya (Material yoxdur)",
+       "lessons": [
+        "M04-16",
+        "M11-10"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Praktiki sessiya (material yoxdur; qovluq adında «Material yoxdur»)"
+     ],
+     "evidence": "fayl yoxdur",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 10,
+     "title": "Session 10 - Joins 3 & Subqueries",
+     "subtitle": "",
+     "original": [
+      "Joins part 2",
+      "Joins part 3"
+     ],
+     "lessons": [
+      "M11-11",
+      "M11-12",
+      "M11-13",
+      "M11-14"
+     ],
+     "items": [
+      {
+       "name": "Joins part 2",
+       "lessons": [
+        "M11-11"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Joins part 3",
+       "lessons": [
+        "M11-12",
+        "M11-13"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Session 10 - Joins 3 & Subqueries",
+       "lessons": [
+        "M11-14"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Joins part 2 (self, non-equi, natural, USING, cross)",
+      "Joins part 3 (outer, köhnə (+) sintaksisi)",
+      "Subqueries (qovluq adında var, faylı yoxdur)"
+     ],
+     "evidence": "fayl",
+     "gaps": [
+      "Subqueries üçün orijinal fayl yoxdur; dərs müəllif tərəfindən yazılıb"
+     ],
+     "files": []
+    },
+    {
+     "n": 11,
+     "title": "Session 11 - SET Operators",
+     "subtitle": "",
+     "original": [
+      "SET operators",
+      "set_operators.sql"
+     ],
+     "lessons": [
+      "M11-15",
+      "M11-16"
+     ],
+     "items": [
+      {
+       "name": "SET operators",
+       "lessons": [
+        "M11-15",
+        "M11-16"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "set_operators.sql",
+       "lessons": [],
+       "note": "Fayldakı nümunələr SET operators dərslərində istifadə olunub.",
+       "files": []
+      }
+     ],
+     "topics": [
+      "SET operators (PDF + set_operators.sql)"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 12,
+     "title": "Session 12 - Praktiki sessiya (Material yoxdur)",
+     "subtitle": "",
+     "original": [],
+     "lessons": [
+      "M11-17"
+     ],
+     "items": [
+      {
+       "name": "Session 12 - Praktiki sessiya (Material yoxdur)",
+       "lessons": [
+        "M11-17"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Praktiki sessiya (material yoxdur)"
+     ],
+     "evidence": "fayl yoxdur",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 13,
+     "title": "Session 13 - Praktiki sessiya (Material yoxdur)",
+     "subtitle": "",
+     "original": [],
+     "lessons": [
+      "M11-18"
+     ],
+     "items": [
+      {
+       "name": "Session 13 - Praktiki sessiya (Material yoxdur)",
+       "lessons": [
+        "M11-18"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Praktiki sessiya (material yoxdur)"
+     ],
+     "evidence": "fayl yoxdur",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 14,
+     "title": "Session 14 - Analytic functions",
+     "subtitle": "",
+     "original": [
+      "Analytic Functions"
+     ],
+     "lessons": [
+      "M11-19",
+      "M11-20",
+      "M11-21"
+     ],
+     "items": [
+      {
+       "name": "Analytic Functions",
+       "lessons": [
+        "M11-19",
+        "M11-20",
+        "M11-21"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Analytic Functions (txt)"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 15,
+     "title": "Session 15 - Exam",
+     "subtitle": "",
+     "original": [],
+     "lessons": [
+      "M11-22"
+     ],
+     "items": [
+      {
+       "name": "Session 15 - Exam",
+       "lessons": [
+        "M11-22"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Exam (material yoxdur; videosu da yoxdur)"
+     ],
+     "evidence": "fayl yoxdur",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 16,
+     "title": "Session 16 - Müsahibə sualları",
+     "subtitle": "",
+     "original": [
+      "SQL müsahibə sualları"
+     ],
+     "lessons": [
+      "M11-23"
+     ],
+     "items": [
+      {
+       "name": "SQL müsahibə sualları",
+       "lessons": [
+        "M11-23"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Müsahibə sualları (mövzu siyahısı + 7 ətraflı sual)"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    }
+   ],
+   "hiddenExtras": [],
+   "extras": []
+  },
+  {
+   "id": "excel",
+   "title": "Data Analytics with Excel & Power BI",
+   "accent": "excel",
+   "intro": "Excel (Session 1–7), Power Query (Session 8–9) və Power BI (Session 10–13).",
+   "sessions": [
+    {
+     "n": 1,
+     "title": "Session 1",
+     "subtitle": "",
+     "original": [
+      "Dərs 1",
+      "Dərs 1_praktika"
+     ],
+     "lessons": [
+      "M02-01",
+      "M02-02",
+      "M02-03",
+      "M02-05"
+     ],
+     "items": [
+      {
+       "name": "Dərs 1",
+       "lessons": [
+        "M02-01",
+        "M02-02",
+        "M02-03",
+        "M02-05"
+       ],
+       "note": "",
+       "files": [
+        "x01-01"
+       ]
+      },
+      {
+       "name": "Dərs 1_praktika",
+       "lessons": [],
+       "note": "Orijinal praktika faylı yüklənə bilər. Dərslərdəki tapşırıqlar ayrıca (öz datası ilə) yazılıb.",
+       "files": [
+        "x01-02"
+       ]
+      }
+     ],
+     "topics": [
+      "Find/Replace",
+      "Flash Fill",
+      "Sort/Filter",
+      "Sadə hesablama",
+      "Formatlar (Number, Date, %, Currency, xüsusi)",
+      "Text to Columns"
+     ],
+     "evidence": "fayl",
+     "gaps": [
+      "Text to Columns (praktikada var) — ayrıca dərs yoxdur"
+     ],
+     "files": [
+      "x01-01",
+      "x01-02"
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Session 2",
+     "subtitle": "",
+     "original": [
+      "Dərs 2",
+      "Dərs 2_praktika"
+     ],
+     "lessons": [
+      "M02-07"
+     ],
+     "items": [
+      {
+       "name": "Dərs 2",
+       "lessons": [
+        "M02-07"
+       ],
+       "note": "",
+       "files": [
+        "x02-01"
+       ]
+      },
+      {
+       "name": "Dərs 2_praktika",
+       "lessons": [],
+       "note": "Orijinal praktika faylı yüklənə bilər. Dərslərdəki tapşırıqlar ayrıca (öz datası ilə) yazılıb.",
+       "files": [
+        "x02-02"
+       ]
+      }
+     ],
+     "topics": [
+      "Formullar (SUM, AVERAGE, MAX, MIN, COUNT, COUNTA, COUNTBLANK)",
+      "Mətn funksiyaları (UPPER/LOWER/PROPER/LEN/SEARCH/LEFT/MID/RIGHT/TRIM/CONCAT)",
+      "İki il cəmləmə",
+      "Faiz hesabları",
+      "Remove Duplicates",
+      "Paste Special"
+     ],
+     "evidence": "fayl",
+     "gaps": [
+      "Remove Duplicates — ayrıca dərs yoxdur",
+      "Paste Special — ayrıca dərs yoxdur"
+     ],
+     "files": [
+      "x02-01",
+      "x02-02"
+     ]
+    },
+    {
+     "n": 3,
+     "title": "Session 3",
+     "subtitle": "",
+     "original": [
+      "Dərs 3",
+      "Dərs 3_praktika"
+     ],
+     "lessons": [
+      "M02-08",
+      "M02-13",
+      "M02-09"
+     ],
+     "items": [
+      {
+       "name": "Dərs 3",
+       "lessons": [
+        "M02-08",
+        "M02-13",
+        "M02-09"
+       ],
+       "note": "",
+       "files": [
+        "x03-01"
+       ]
+      },
+      {
+       "name": "Dərs 3_praktika",
+       "lessons": [],
+       "note": "Orijinal praktika faylı (adı orijinalda belədir: «Dərs 3_praktika.xlsx surəti.xlsx») yüklənə bilər. Dərslərdəki tapşırıqlar ayrıca yazılıb.",
+       "files": [
+        "x03-02"
+       ]
+      }
+     ],
+     "topics": [
+      "IF, AND, OR",
+      "Nested IF",
+      "IFERROR",
+      "Tarix formulları (Day, Month, Year, Weekday, Yaş, Today)"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": [
+      "x03-01",
+      "x03-02"
+     ]
+    },
+    {
+     "n": 4,
+     "title": "Session 4",
+     "subtitle": "",
+     "original": [
+      "Dərs 4",
+      "Dərs 4_praktika"
+     ],
+     "lessons": [
+      "M02-06",
+      "M02-10",
+      "M02-14"
+     ],
+     "items": [
+      {
+       "name": "Dərs 4",
+       "lessons": [
+        "M02-06",
+        "M02-10",
+        "M02-14"
+       ],
+       "note": "",
+       "files": [
+        "x04-01"
+       ]
+      },
+      {
+       "name": "Dərs 4_praktika",
+       "lessons": [],
+       "note": "Orijinal praktika faylı yüklənə bilər (orijinalda eyni məzmunlu «surəti» nüsxəsi də var). Dərslərdəki tapşırıqlar ayrıca yazılıb.",
+       "files": [
+        "x04-02"
+       ]
+      }
+     ],
+     "topics": [
+      "Absolute/Relative istinad",
+      "SUMIF, AVERAGEIF, COUNTIF",
+      "SUMIFS, AVERAGEIFS, COUNTIFS",
+      "Conditional Formatting"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": [
+      "x04-01",
+      "x04-02"
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Session 5",
+     "subtitle": "",
+     "original": [
+      "Dərs 5",
+      "Dərs 5_praktika"
+     ],
+     "lessons": [
+      "M02-11",
+      "M02-12"
+     ],
+     "items": [
+      {
+       "name": "Dərs 5",
+       "lessons": [
+        "M02-11",
+        "M02-12"
+       ],
+       "note": "",
+       "files": [
+        "x05-01"
+       ]
+      },
+      {
+       "name": "Dərs 5_praktika",
+       "lessons": [],
+       "note": "Orijinal praktika faylı yüklənə bilər. Dərslərdəki tapşırıqlar ayrıca (öz datası ilə) yazılıb.",
+       "files": [
+        "x05-02"
+       ]
+      }
+     ],
+     "topics": [
+      "VLOOKUP",
+      "HLOOKUP",
+      "XLOOKUP",
+      "Data Validation (praktikada)"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": [
+      "x05-01",
+      "x05-02"
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Session 6",
+     "subtitle": "",
+     "original": [
+      "Dərs 6",
+      "Dərs 6 - praktika"
+     ],
+     "lessons": [
+      "M02-04"
+     ],
+     "items": [
+      {
+       "name": "Dərs 6",
+       "lessons": [
+        "M02-04"
+       ],
+       "note": "",
+       "files": [
+        "x06-02"
+       ]
+      },
+      {
+       "name": "Dərs 6 - praktika",
+       "lessons": [],
+       "note": "Orijinal praktika faylı yüklənə bilər. Dərslərdəki tapşırıqlar ayrıca (öz datası ilə) yazılıb.",
+       "files": [
+        "x06-01"
+       ]
+      }
+     ],
+     "topics": [
+      "Excel Tables (faylda 8 cədvəl)",
+      "Cədvəllər arası axtarış (FIN/ad, məzənnə, əməliyyat nömrəsi)"
+     ],
+     "evidence": "təxmin",
+     "gaps": [
+      "Faylda mövzu adı yazılmayıb; yuxarıdakı mövzular cədvəl strukturundan çıxarılıb"
+     ],
+     "files": [
+      "x06-02",
+      "x06-01"
+     ]
+    },
+    {
+     "n": 7,
+     "title": "Session 7",
+     "subtitle": "",
+     "original": [
+      "Ders 7"
+     ],
+     "lessons": [
+      "M03-01",
+      "M03-02",
+      "M03-03",
+      "M03-04",
+      "M03-05"
+     ],
+     "items": [
+      {
+       "name": "Ders 7",
+       "lessons": [
+        "M03-01",
+        "M03-02",
+        "M03-03",
+        "M03-04",
+        "M03-05"
+       ],
+       "note": "",
+       "files": [
+        "x07-01"
+       ]
+      }
+     ],
+     "topics": [
+      "Satış datası üzərində rüblük cəmlər və hesabat cədvəli (Pivot Table ehtimalı)"
+     ],
+     "evidence": "təxmin",
+     "gaps": [
+      "Faylda Pivot/diaqram saxlanılmayıb; Pivot Table, diaqram və dashboard dərsləri bu faylın real məzmunu ilə təsdiqlənməyib"
+     ],
+     "files": [
+      "x07-01"
+     ]
+    },
+    {
+     "n": 8,
+     "title": "Session 8 - Power Query Editor 1",
+     "subtitle": "",
+     "original": [
+      "Clean data",
+      "Task1"
+     ],
+     "lessons": [
+      "M03-07",
+      "M03-08"
+     ],
+     "items": [
+      {
+       "name": "Clean data",
+       "lessons": [
+        "M03-07",
+        "M03-08"
+       ],
+       "note": "",
+       "files": [
+        "x08-01"
+       ]
+      },
+      {
+       "name": "Task1",
+       "lessons": [],
+       "note": "Orijinal fayl yüklənə bilər; bu fayl üçün ayrıca dərs hazırlanmayıb (Session-un Power Query dərslərinə bax).",
+       "files": [
+        "x08-02"
+       ]
+      }
+     ],
+     "topics": [
+      "Clean data (təmizləmə)",
+      "Unpivot",
+      "Fill Down",
+      "Task1: 18 addımlıq təmizləmə tapşırığı"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": [
+      "x08-01",
+      "x08-02"
+     ]
+    },
+    {
+     "n": 9,
+     "title": "Session 9 - Power Query Editor 2",
+     "subtitle": "",
+     "original": [
+      "PowerBI-Data",
+      "S 2-questions",
+      "Sessiya 2 task"
+     ],
+     "lessons": [
+      "M03-09",
+      "M03-10",
+      "M03-11"
+     ],
+     "items": [
+      {
+       "name": "PowerBI-Data",
+       "lessons": [
+        "M03-09",
+        "M03-10",
+        "M03-11"
+       ],
+       "note": "",
+       "files": [
+        "x09-03",
+        "x09-04",
+        "x09-05",
+        "x09-06",
+        "x09-07",
+        "x09-08",
+        "x09-09",
+        "x09-10",
+        "x09-11",
+        "x09-12",
+        "x09-13",
+        "x09-14",
+        "x09-15",
+        "x09-16",
+        "x09-17",
+        "x09-18",
+        "x09-19"
+       ]
+      },
+      {
+       "name": "S 2-questions",
+       "lessons": [],
+       "note": "Orijinal fayl yüklənə bilər; bu fayl üçün ayrıca dərs hazırlanmayıb (Session-un Power Query dərslərinə bax).",
+       "files": [
+        "x09-01"
+       ]
+      },
+      {
+       "name": "Sessiya 2 task",
+       "lessons": [],
+       "note": "Orijinal fayl yüklənə bilər; bu fayl üçün ayrıca dərs hazırlanmayıb (Session-un Power Query dərslərinə bax).",
+       "files": [
+        "x09-02"
+       ]
+      }
+     ],
+     "topics": [
+      "Append (rüblük fayllar, ölkələr)",
+      "Merge",
+      "Add Column from Examples / Transform",
+      "Split Column, Group By",
+      "Pivot/Unpivot",
+      "Tarix xətaları (Date error)",
+      "View tab",
+      "Data Modelling (Fact + Geography/Product/Customer)",
+      "Sessiya 2 tapşırığı (Sales-18/19/20 append + merge)"
+     ],
+     "evidence": "fayl",
+     "gaps": [
+      "Data Modelling.xlsx Session 9 qovluğundadır; Power BI Desktop dərsləri ilə əlaqəsi Session 10-da göstərilir"
+     ],
+     "files": [
+      "x09-03",
+      "x09-04",
+      "x09-05",
+      "x09-06",
+      "x09-07",
+      "x09-08",
+      "x09-09",
+      "x09-10",
+      "x09-11",
+      "x09-12",
+      "x09-13",
+      "x09-14",
+      "x09-15",
+      "x09-16",
+      "x09-17",
+      "x09-18",
+      "x09-19",
+      "x09-01",
+      "x09-02"
+     ]
+    },
+    {
+     "n": 10,
+     "title": "Session 10 - Power BI Desktop",
+     "subtitle": "",
+     "original": [],
+     "lessons": [
+      "M10-01",
+      "M10-02",
+      "M10-03"
+     ],
+     "items": [
+      {
+       "name": "Session 10 - Power BI Desktop",
+       "lessons": [
+        "M10-01",
+        "M10-02",
+        "M10-03"
+       ],
+       "note": "",
+       "files": [
+        "x09-05"
+       ]
+      }
+     ],
+     "refFilesNote": "Bu fayl orijinalda Session 9 qovluğunda tapılıb; Power BI günlərinin datası olması TƏXMİNDİR (Session 10–13 qovluqları boşdur).",
+     "topics": [
+      "Power BI Desktop",
+      "Data model (Fact/Dimension əlaqələri)"
+     ],
+     "evidence": "təxmin",
+     "gaps": [
+      "Session 10–13 qovluqları boşdur; mövzu qovluq adlarından götürülüb. Dərslər orijinal material deyil, müəllif tərəfindən yazılıb"
+     ],
+     "files": [
+      "x09-05"
+     ]
+    },
+    {
+     "n": 11,
+     "title": "Session 11 - Power BI Visualization",
+     "subtitle": "",
+     "original": [],
+     "lessons": [
+      "M10-04",
+      "M10-05",
+      "M10-06"
+     ],
+     "items": [
+      {
+       "name": "Session 11 - Power BI Visualization",
+       "lessons": [
+        "M10-04",
+        "M10-05",
+        "M10-06"
+       ],
+       "note": "",
+       "files": [
+        "x09-16"
+       ]
+      }
+     ],
+     "refFilesNote": "Bu fayl orijinalda Session 9 qovluğunda tapılıb; Power BI günlərinin datası olması TƏXMİNDİR (Session 10–13 qovluqları boşdur).",
+     "topics": [
+      "Power BI Visualization"
+     ],
+     "evidence": "təxmin",
+     "gaps": [
+      "Qovluq boşdur; dərslər orijinal material deyil"
+     ],
+     "files": [
+      "x09-16"
+     ]
+    },
+    {
+     "n": 12,
+     "title": "Session 12 - Power BI DAX functions",
+     "subtitle": "",
+     "original": [],
+     "lessons": [
+      "M10-07",
+      "M10-08",
+      "M10-09"
+     ],
+     "items": [
+      {
+       "name": "Session 12 - Power BI DAX functions",
+       "lessons": [
+        "M10-07",
+        "M10-08",
+        "M10-09"
+       ],
+       "note": "",
+       "files": [
+        "x09-16"
+       ]
+      }
+     ],
+     "refFilesNote": "Bu fayl orijinalda Session 9 qovluğunda tapılıb; Power BI günlərinin datası olması TƏXMİNDİR (Session 10–13 qovluqları boşdur).",
+     "topics": [
+      "Power BI DAX functions"
+     ],
+     "evidence": "təxmin",
+     "gaps": [
+      "Qovluq boşdur; dərslər orijinal material deyil"
+     ],
+     "files": [
+      "x09-16"
+     ]
+    },
+    {
+     "n": 13,
+     "title": "Session 13 - Power BI Overall",
+     "subtitle": "",
+     "original": [],
+     "lessons": [
+      "M10-10",
+      "M10-11",
+      "M10-12"
+     ],
+     "items": [
+      {
+       "name": "Session 13 - Power BI Overall",
+       "lessons": [
+        "M10-10",
+        "M10-11",
+        "M10-12"
+       ],
+       "note": "",
+       "files": [
+        "x09-16"
+       ]
+      }
+     ],
+     "refFilesNote": "Bu fayl orijinalda Session 9 qovluğunda tapılıb; Power BI günlərinin datası olması TƏXMİNDİR (Session 10–13 qovluqları boşdur).",
+     "topics": [
+      "Power BI Overall (layihə və yayımlama)"
+     ],
+     "evidence": "təxmin",
+     "gaps": [
+      "Qovluq boşdur; dərslər orijinal material deyil"
+     ],
+     "files": [
+      "x09-16"
+     ]
+    }
+   ],
+   "hiddenExtras": [
+    "M03-06",
+    "M03-12",
+    "M03-13",
+    "M03-14"
+   ],
+   "extras": [],
+   "parts": [
+    {
+     "title": "Excel",
+     "from": 1,
+     "to": 7
+    },
+    {
+     "title": "Power BI",
+     "from": 8,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "id": "python",
+   "title": "Data Analytics with Python",
+   "accent": "python",
+   "intro": "Python əsaslarından NumPy, Pandas və Matplotlib-a qədər.",
+   "sessions": [
+    {
+     "n": 1,
+     "title": "Session 1",
+     "subtitle": "",
+     "original": [
+      "Print command",
+      "Variables",
+      "Data types (int and float)",
+      "Text data types (str)",
+      "Boolean type"
+     ],
+     "lessons": [
+      "M05-01",
+      "M05-02"
+     ],
+     "items": [
+      {
+       "name": "Print command",
+       "lessons": [
+        "M05-01"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Variables",
+       "lessons": [
+        "M05-02"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Data types (int and float)",
+       "lessons": [],
+       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
+       "files": []
+      },
+      {
+       "name": "Text data types (str)",
+       "lessons": [],
+       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
+       "files": []
+      },
+      {
+       "name": "Boolean type",
+       "lessons": [],
+       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
+       "files": []
+      }
+     ],
+     "topics": [
+      "print",
+      "Variables",
+      "int/float",
+      "str",
+      "bool"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 2,
+     "title": "Session 2",
+     "subtitle": "",
+     "original": [
+      "Python Operators",
+      "String formatting (F-Strings) & String"
+     ],
+     "lessons": [
+      "M05-03"
+     ],
+     "items": [
+      {
+       "name": "Python Operators",
+       "lessons": [
+        "M05-03"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "String formatting (F-Strings) & String",
+       "lessons": [],
+       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Operators",
+      "F-strings və String"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 3,
+     "title": "Session 3",
+     "subtitle": "",
+     "original": [
+      "Data type - List",
+      "List methods",
+      "Set and set methods"
+     ],
+     "lessons": [
+      "M05-04",
+      "M05-05"
+     ],
+     "items": [
+      {
+       "name": "Data type - List",
+       "lessons": [
+        "M05-04"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "List methods",
+       "lessons": [],
+       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
+       "files": []
+      },
+      {
+       "name": "Set and set methods",
+       "lessons": [
+        "M05-05"
+       ],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "list",
+      "list methods",
+      "set və set methods"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 4,
+     "title": "Session 4",
+     "subtitle": "",
+     "original": [
+      "Dictionary and dictionary methods",
+      "Tuple and tuple methods",
+      "Task1"
+     ],
+     "lessons": [
+      "M05-06"
+     ],
+     "items": [
+      {
+       "name": "Dictionary and dictionary methods",
+       "lessons": [
+        "M05-06"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Tuple and tuple methods",
+       "lessons": [],
+       "note": "Tuple mövzusu Session 3-dəki set və tuple dərsində keçilir.",
+       "files": []
+      },
+      {
+       "name": "Task1",
+       "lessons": [],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "dict",
+      "tuple",
+      "Task1"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 5,
+     "title": "Session 5",
+     "subtitle": "",
+     "original": [
+      "if _ else _ elif",
+      "Python loops",
+      "Match function"
+     ],
+     "lessons": [
+      "M05-07",
+      "M05-08"
+     ],
+     "items": [
+      {
+       "name": "if _ else _ elif",
+       "lessons": [
+        "M05-07"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Python loops",
+       "lessons": [
+        "M05-08"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Match function",
+       "lessons": [],
+       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
+       "files": []
+      }
+     ],
+     "topics": [
+      "if/elif/else",
+      "loops",
+      "match"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 6,
+     "title": "Session 6",
+     "subtitle": "",
+     "original": [
+      "Break, Pass and Continue",
+      "Range, zip and enumerate",
+      "Task2"
+     ],
+     "lessons": [],
+     "items": [
+      {
+       "name": "Break, Pass and Continue",
+       "lessons": [],
+       "note": "Dövrlər dərsinə (Session 5) daxildir.",
+       "files": []
+      },
+      {
+       "name": "Range, zip and enumerate",
+       "lessons": [],
+       "note": "Dövrlər dərsinə (Session 5) daxildir.",
+       "files": []
+      },
+      {
+       "name": "Task2",
+       "lessons": [],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "break/pass/continue",
+      "range/zip/enumerate",
+      "Task2"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 7,
+     "title": "Session 7",
+     "subtitle": "",
+     "original": [
+      "Python functions - part 1",
+      "Python functions - part 2",
+      "user input() function",
+      "Task3"
+     ],
+     "lessons": [
+      "M05-09",
+      "M05-10"
+     ],
+     "items": [
+      {
+       "name": "Python functions - part 1",
+       "lessons": [
+        "M05-09"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Python functions - part 2",
+       "lessons": [],
+       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
+       "files": []
+      },
+      {
+       "name": "user input() function",
+       "lessons": [
+        "M05-10"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Task3",
+       "lessons": [],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "Funksiyalar 1–2",
+      "input()",
+      "Task3"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 8,
+     "title": "Session 8",
+     "subtitle": "",
+     "original": [
+      "Try - except - finally",
+      "try-except",
+      "try-except task"
+     ],
+     "lessons": [
+      "M05-11"
+     ],
+     "items": [
+      {
+       "name": "Try - except - finally",
+       "lessons": [
+        "M05-11"
+       ],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "try-except",
+       "lessons": [],
+       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
+       "files": []
+      },
+      {
+       "name": "try-except task",
+       "lessons": [],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "try/except/finally",
+      "try-except tapşırığı"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 9,
+     "title": "Session 9",
+     "subtitle": "",
+     "original": [
+      "Numpy modul ve Array yaradilmasi",
+      "Array indeksleshdirme ve slicing",
+      "Array uzerinde emeliyyatlar",
+      "Numpy random ve ufunc",
+      "Numpy set operations",
+      "NumPy task"
+     ],
+     "lessons": [],
+     "items": [
+      {
+       "name": "Numpy modul ve Array yaradilmasi",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Array indeksleshdirme ve slicing",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Array uzerinde emeliyyatlar",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Numpy random ve ufunc",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Numpy set operations",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "NumPy task",
+       "lessons": [],
+       "note": "",
+       "files": []
+      }
+     ],
+     "topics": [
+      "NumPy: array, indeksləmə, əməliyyatlar, random/ufunc, set operations, NumPy task"
+     ],
+     "evidence": "fayl",
+     "gaps": [],
+     "files": []
+    },
+    {
+     "n": 10,
+     "title": "Session 10",
+     "subtitle": "",
+     "original": [
+      "Pandas#1",
+      "Pandas#2 DataFrames and series",
+      "Pandas#3 Indexes",
+      "Pandas#4 Filter",
+      "Pandas#5 update value"
+     ],
+     "lessons": [],
+     "items": [
+      {
+       "name": "Pandas#1",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Pandas#2 DataFrames and series",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Pandas#3 Indexes",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Pandas#4 Filter",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Pandas#5 update value",
+       "lessons": [],
+       "note": "",
+       "files": []
+      }
+     ],
+     "folder": "Session 10-11",
+     "topics": [
+      "Pandas #1–#5 (DataFrame/Series, Indexes, Filter, update value)"
+     ],
+     "evidence": "təxmin",
+     "gaps": [
+      "Orijinalda «Session 10-11» tək qovluqdur, RECORDS-da isə iki ayrı gündür; #1–#5 / #6–#10 bölgüsü TƏXMİNDİR"
+     ],
+     "files": []
+    },
+    {
+     "n": 11,
+     "title": "Session 11",
+     "subtitle": "",
+     "original": [
+      "Pandas#6 addcolrow",
+      "Pandas#7 sort_values",
+      "Pandas#8 Grouping",
+      "Pandas#9 cleaning",
+      "Pandas#10 Date"
+     ],
+     "lessons": [],
+     "items": [
+      {
+       "name": "Pandas#6 addcolrow",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Pandas#7 sort_values",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Pandas#8 Grouping",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Pandas#9 cleaning",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Pandas#10 Date",
+       "lessons": [],
+       "note": "",
+       "files": []
+      }
+     ],
+     "folder": "Session 10-11",
+     "topics": [
+      "Pandas #6–#10 (add col/row, sort_values, Grouping, cleaning, Date)"
+     ],
+     "evidence": "təxmin",
+     "gaps": [
+      "Bölgü təxmindir (yuxarıya bax)"
+     ],
+     "files": []
+    },
+    {
+     "n": 12,
+     "title": "Session 12",
+     "subtitle": "",
+     "original": [
+      "Matplotlib#1 linechart",
+      "#2 barchart",
+      "#3 Piechart",
+      "#4",
+      "#5 Linespace"
+     ],
+     "lessons": [],
+     "items": [
+      {
+       "name": "Matplotlib#1 linechart",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "#2 barchart",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "#3 Piechart",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "#4",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "#5 Linespace",
+       "lessons": [],
+       "note": "",
+       "files": []
+      }
+     ],
+     "folder": "Session 12 - 13",
+     "topics": [
+      "Matplotlib #1–#5 (line, bar, pie, #4, linspace)"
+     ],
+     "evidence": "təxmin",
+     "gaps": [
+      "Orijinalda «Session 12 - 13» tək qovluqdur, RECORDS-da iki gündür; bölgü TƏXMİNDİR"
+     ],
+     "files": []
+    },
+    {
+     "n": 13,
+     "title": "Session 13",
+     "subtitle": "",
+     "original": [
+      "#6 Hist",
+      "#7 scatterplot",
+      "#8 Time",
+      "#9",
+      "Students performance in exams",
+      "netflix_titles"
+     ],
+     "lessons": [],
+     "items": [
+      {
+       "name": "#6 Hist",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "#7 scatterplot",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "#8 Time",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "#9",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "Students performance in exams",
+       "lessons": [],
+       "note": "",
+       "files": []
+      },
+      {
+       "name": "netflix_titles",
+       "lessons": [],
+       "note": "",
+       "files": []
+      }
+     ],
+     "folder": "Session 12 - 13",
+     "topics": [
+      "Matplotlib #6–#9 (hist, scatter, time, #9 boş notebook), Students performance, netflix_titles"
+     ],
+     "evidence": "təxmin",
+     "gaps": [
+      "Bölgü təxmindir; «#9» notebook-u boşdur"
+     ],
+     "files": []
+    }
+   ],
+   "hiddenExtras": [
+    "M05-12",
+    "M05-13"
+   ],
+   "extras": []
+  }
+ ],
+ "extras": {
+  "title": "",
+  "note": "",
+  "lessons": []
+ },
+ "origin": {
+  "M10": "Power BI dərsləri orijinal materialda yox idi (qovluqlar boş); BAYRAMZADA ACADEMY üçün yeni yazılıb."
+ },
+ "hiddenExtras": {
+  "title": "Əlavə materiallar",
+  "note": "Bu dərslər orijinal kurs ağacında yoxdur; əvvəllər hazırlanıb və silinməyib.",
+  "lessons": [
+   "M01-01",
+   "M01-02",
+   "M01-03",
+   "M01-04",
+   "M01-05",
+   "M01-06",
+   "M01-07",
+   "M01-08"
+  ]
+ },
+ "practiceFiles": {
+  "x01-01": {
+   "name": "Dərs 1.xlsx",
+   "path": "practice/excel/x01-01.xlsx",
+   "size": 54485
+  },
+  "x01-02": {
+   "name": "Dərs 1_praktika.xlsx",
+   "path": "practice/excel/x01-02.xlsx",
+   "size": 39119
+  },
+  "x02-01": {
+   "name": "Dərs 2.xlsx",
+   "path": "practice/excel/x02-01.xlsx",
+   "size": 33688
+  },
+  "x02-02": {
+   "name": "Dərs 2_praktika.xlsx",
+   "path": "practice/excel/x02-02.xlsx",
+   "size": 119715
+  },
+  "x03-01": {
+   "name": "Dərs 3.xlsx",
+   "path": "practice/excel/x03-01.xlsx",
+   "size": 29076
+  },
+  "x03-02": {
+   "name": "Dərs 3_praktika.xlsx surəti.xlsx",
+   "path": "practice/excel/x03-02.xlsx",
+   "size": 150208
+  },
+  "x04-01": {
+   "name": "Dərs 4.xlsx",
+   "path": "practice/excel/x04-01.xlsx",
+   "size": 117490
+  },
+  "x04-02": {
+   "name": "Dərs 4_praktika.xlsx",
+   "path": "practice/excel/x04-02.xlsx",
+   "size": 154554
+  },
+  "x05-01": {
+   "name": "Dərs 5.xlsx",
+   "path": "practice/excel/x05-01.xlsx",
+   "size": 109984
+  },
+  "x05-02": {
+   "name": "Dərs 5_praktika.xlsx",
+   "path": "practice/excel/x05-02.xlsx",
+   "size": 165899
+  },
+  "x06-01": {
+   "name": "Dərs 6 - praktika.xlsx",
+   "path": "practice/excel/x06-01.xlsx",
+   "size": 15754
+  },
+  "x06-02": {
+   "name": "Dərs 6.xlsx",
+   "path": "practice/excel/x06-02.xlsx",
+   "size": 26319
+  },
+  "x07-01": {
+   "name": "Ders 7.xlsx",
+   "path": "practice/excel/x07-01.xlsx",
+   "size": 14184
+  },
+  "x08-01": {
+   "name": "Clean data.xlsx",
+   "path": "practice/excel/x08-01.xlsx",
+   "size": 27804
+  },
+  "x08-02": {
+   "name": "Task1.xlsx",
+   "path": "practice/excel/x08-02.xlsx",
+   "size": 15078
+  },
+  "x09-01": {
+   "name": "S 2-questions.docx",
+   "path": "practice/excel/x09-01.docx",
+   "size": 17240
+  },
+  "x09-02": {
+   "name": "Sessiya 2 task.xlsx",
+   "path": "practice/excel/x09-02.xlsx",
+   "size": 25647
+  },
+  "x09-03": {
+   "name": "2020 IV rüb.xlsx",
+   "path": "practice/excel/x09-03.xlsx",
+   "size": 186340
+  },
+  "x09-04": {
+   "name": "Add Column.xlsx",
+   "path": "practice/excel/x09-04.xlsx",
+   "size": 69162
+  },
+  "x09-05": {
+   "name": "Data Modelling.xlsx",
+   "path": "practice/excel/x09-05.xlsx",
+   "size": 5542332
+  },
+  "x09-06": {
+   "name": "Date error.xlsx",
+   "path": "practice/excel/x09-06.xlsx",
+   "size": 9259
+  },
+  "x09-07": {
+   "name": "Dünya Əhalisi - Append.xlsx",
+   "path": "practice/excel/x09-07.xlsx",
+   "size": 33195
+  },
+  "x09-08": {
+   "name": "Dünya Əhalisi - Merge.xlsx",
+   "path": "practice/excel/x09-08.xlsx",
+   "size": 32416
+  },
+  "x09-09": {
+   "name": "Dünya əhalisi.xlsx",
+   "path": "practice/excel/x09-09.xlsx",
+   "size": 132107
+  },
+  "x09-10": {
+   "name": "Fill -data.xlsx",
+   "path": "practice/excel/x09-10.xlsx",
+   "size": 15254
+  },
+  "x09-11": {
+   "name": "General İnfo PQE.xlsx",
+   "path": "practice/excel/x09-11.xlsx",
+   "size": 15282
+  },
+  "x09-12": {
+   "name": "Pivot - Unpivot.xlsx",
+   "path": "practice/excel/x09-12.xlsx",
+   "size": 11051
+  },
+  "x09-13": {
+   "name": "Split Column -Group By.xlsx",
+   "path": "practice/excel/x09-13.xlsx",
+   "size": 129221
+  },
+  "x09-14": {
+   "name": "Transform və Add Column.xlsx",
+   "path": "practice/excel/x09-14.xlsx",
+   "size": 151520
+  },
+  "x09-15": {
+   "name": "View tab.xlsx",
+   "path": "practice/excel/x09-15.xlsx",
+   "size": 186925
+  },
+  "x09-16": {
+   "name": "Əsas data.xlsx",
+   "path": "practice/excel/x09-16.xlsx",
+   "size": 6698437
+  },
+  "x09-17": {
+   "name": "2020 I rüb.xlsx",
+   "path": "practice/excel/x09-17.xlsx",
+   "size": 186304
+  },
+  "x09-18": {
+   "name": "2020 II rüb.xlsx",
+   "path": "practice/excel/x09-18.xlsx",
+   "size": 186565
+  },
+  "x09-19": {
+   "name": "2020 III rüb.xlsx",
+   "path": "practice/excel/x09-19.xlsx",
+   "size": 186707
+  }
+ }
+}

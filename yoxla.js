@@ -12,8 +12,9 @@ async function run() {
   let bad = 0, n = 0;
   for (const f of man.files) {
     n++; const li = document.createElement("li"); let msg = "", ok = false;
-    try { const r = await fetch(f.path + "?x=" + Date.now(), { cache: "no-store" });
+    try { const r = await fetch(f.path + "?x=" + Date.now(), { cache: "no-store", method: f.lazy ? "HEAD" : "GET" });
       if (!r.ok) msg = "YOXDUR (HTTP " + r.status + ")";
+      else if (f.lazy) ok = true;
       else { const b = await r.arrayBuffer(); const h = hex(await crypto.subtle.digest("SHA-256", b));
         if (b.byteLength !== f.size) msg = "ÖLÇÜ fərqlidir (" + b.byteLength + " ≠ " + f.size + ") — fayl başqa versiyadandır";
         else if (h !== f.sha256) msg = "MƏZMUN fərqlidir — fayl başqa versiyadandır"; else ok = true; } }
@@ -24,5 +25,5 @@ async function run() {
   sum.textContent = bad ? bad + " fayl problemlidir (cəmi " + n + "). ✖ olanları yenidən yükləyin (versiya: " + man.appVersion + ", build " + man.buildVersion + ")." : "Hamısı düzgündür: " + n + "/" + n + " fayl (versiya " + man.appVersion + ").";
 }
 $("go").onclick = run;
-$("clean").onclick = async () => { try { for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); for (const k of await caches.keys()) if (k.startsWith("bb-")) await caches.delete(k); alert("Köhnə Service Worker və tətbiq keşi silindi (tələbə datası və lab keşi toxunulmadı). İndi tətbiq səhifəsini yeniləyin."); } catch (e) { alert("Alınmadı: " + e.message); } };
+$("clean").onclick = async () => { try { for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); for (const k of await caches.keys()) if (k.startsWith("ab-") || k.startsWith("bb-")) await caches.delete(k); alert("Köhnə Service Worker və tətbiq keşi silindi (tələbə datası və lab keşi toxunulmadı). İndi tətbiq səhifəsini yeniləyin."); } catch (e) { alert("Alınmadı: " + e.message); } };
 run();
