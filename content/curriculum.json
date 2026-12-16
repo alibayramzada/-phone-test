@@ -6,14 +6,14 @@
    "id": "sql",
    "title": "Data Analytics with SQL",
    "accent": "sql",
-   "intro": "SQL kursu: HR Schema üzərində sorğulardan analitik funksiyalara qədər. Texniki terminlər orijinal ingiliscə saxlanılır.",
+   "intro": "SQL kursu: HR Schema üzərində sorğulardan analitik funksiyalara qədər. Texniki terminlər ingilis dilində də verilir.",
    "sessions": [
     {
      "n": 1,
      "title": "Session 1 - SQL intro",
      "subtitle": "",
      "original": [
-      "SQL_intro"
+      "SQL-ə giriş və HR Schema"
      ],
      "lessons": [
       "M04-01",
@@ -21,13 +21,14 @@
      ],
      "items": [
       {
-       "name": "SQL_intro",
+       "name": "SQL-ə giriş və HR Schema",
        "lessons": [
         "M04-01",
         "M11-01"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "SQL_intro"
       }
      ],
      "topics": [
@@ -35,17 +36,18 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 1 - SQL intro"
     },
     {
      "n": 2,
      "title": "Session 2 - Data Retrieving & Restricting and Sorting Data",
      "subtitle": "",
      "original": [
-      "Retrieving Data",
-      "Restricting Data",
-      "Sorting Data",
-      "Tasks və Solutions"
+      "Məlumatın seçilməsi (SELECT)",
+      "Məlumatın məhdudlaşdırılması (WHERE)",
+      "Məlumatın sıralanması (ORDER BY)",
+      "Tapşırıqlar və həllər"
      ],
      "lessons": [
       "M04-02",
@@ -58,39 +60,43 @@
      ],
      "items": [
       {
-       "name": "Retrieving Data",
+       "name": "Məlumatın seçilməsi (SELECT)",
        "lessons": [
         "M04-02"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Retrieving Data"
       },
       {
-       "name": "Restricting Data",
+       "name": "Məlumatın məhdudlaşdırılması (WHERE)",
        "lessons": [
         "M04-03",
         "M04-04",
         "M04-05"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Restricting Data"
       },
       {
-       "name": "Sorting Data",
+       "name": "Məlumatın sıralanması (ORDER BY)",
        "lessons": [
         "M04-06",
         "M04-15"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Sorting Data"
       },
       {
-       "name": "Tasks və Solutions",
+       "name": "Tapşırıqlar və həllər",
        "lessons": [
         "M11-02"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Tasks və Solutions"
       }
      ],
      "topics": [
@@ -98,14 +104,15 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 2 - Data Retrieving & Restricting and Sorting Data"
     },
     {
      "n": 3,
      "title": "Session 3 - Single row functions",
      "subtitle": "",
      "original": [
-      "Single row functions (Code Samples)"
+      "Single row funksiyalar"
      ],
      "lessons": [
       "M04-07",
@@ -114,14 +121,15 @@
      ],
      "items": [
       {
-       "name": "Single row functions (Code Samples)",
+       "name": "Single row funksiyalar",
        "lessons": [
         "M04-07",
         "M04-08",
         "M11-03"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Single row functions (Code Samples)"
       }
      ],
      "topics": [
@@ -129,26 +137,28 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 3 - Single row functions"
     },
     {
      "n": 4,
      "title": "Session 4 - Single row functions 2",
      "subtitle": "",
      "original": [
-      "Single row functions 2 (Code Samples)"
+      "Single row funksiyalar 2: tarix və vaxt"
      ],
      "lessons": [
       "M04-09"
      ],
      "items": [
       {
-       "name": "Single row functions 2 (Code Samples)",
+       "name": "Single row funksiyalar 2: tarix və vaxt",
        "lessons": [
         "M04-09"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Single row functions 2 (Code Samples)"
       }
      ],
      "topics": [
@@ -156,16 +166,17 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 4 - Single row functions 2"
     },
     {
      "n": 5,
      "title": "Session 5 - Conversion functions & Conditional expressions",
      "subtitle": "",
      "original": [
-      "Conversion functions",
-      "Conditional expressions",
-      "Tasks və Solutions"
+      "Tip çevrilməsi (Conversion functions)",
+      "Şərti ifadələr (Conditional expressions)",
+      "Tapşırıqlar və həllər"
      ],
      "lessons": [
       "M04-10",
@@ -175,29 +186,32 @@
      ],
      "items": [
       {
-       "name": "Conversion functions",
+       "name": "Tip çevrilməsi (Conversion functions)",
        "lessons": [
         "M04-10"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Conversion functions"
       },
       {
-       "name": "Conditional expressions",
+       "name": "Şərti ifadələr (Conditional expressions)",
        "lessons": [
         "M04-11",
         "M04-12"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Conditional expressions"
       },
       {
-       "name": "Tasks və Solutions",
+       "name": "Tapşırıqlar və həllər",
        "lessons": [
         "M11-04"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Tasks və Solutions"
       }
      ],
      "topics": [
@@ -205,15 +219,16 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 5 - Conversion functions & Conditional expressions"
     },
     {
      "n": 6,
      "title": "Session 6 - Group functions and Grouping data",
      "subtitle": "",
      "original": [
-      "Group functions",
-      "Tasks və Solutions"
+      "Aqreqat funksiyalar və qruplaşdırma",
+      "Tapşırıqlar və həllər"
      ],
      "lessons": [
       "M04-13",
@@ -222,21 +237,23 @@
      ],
      "items": [
       {
-       "name": "Group functions",
+       "name": "Aqreqat funksiyalar və qruplaşdırma",
        "lessons": [
         "M04-13",
         "M04-14"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Group functions"
       },
       {
-       "name": "Tasks və Solutions",
+       "name": "Tapşırıqlar və həllər",
        "lessons": [
         "M11-05"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Tasks və Solutions"
       }
      ],
      "topics": [
@@ -244,14 +261,15 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 6 - Group functions and Grouping data"
     },
     {
      "n": 7,
      "title": "Session 7 - Joins 1",
      "subtitle": "",
      "original": [
-      "SQL_Joins"
+      "JOIN əməliyyatları 1"
      ],
      "lessons": [
       "M11-06",
@@ -259,13 +277,14 @@
      ],
      "items": [
       {
-       "name": "SQL_Joins",
+       "name": "JOIN əməliyyatları 1",
        "lessons": [
         "M11-06",
         "M11-07"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "SQL_Joins"
       }
      ],
      "topics": [
@@ -273,15 +292,16 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 7 - Joins 1"
     },
     {
      "n": 8,
      "title": "Session 8 - Joins 2",
      "subtitle": "",
      "original": [
-      "SQL_Joins",
-      "Joins part 1"
+      "JOIN nümunələri",
+      "JOIN əməliyyatları 2: çoxşərtli və çoxlu JOIN"
      ],
      "lessons": [
       "M11-08",
@@ -289,19 +309,21 @@
      ],
      "items": [
       {
-       "name": "SQL_Joins",
+       "name": "JOIN nümunələri",
        "lessons": [],
-       "note": "Session 7-dəki faylla eynidir; mövzu orada keçilir.",
-       "files": []
+       "note": "Bu mövzu Session 7-də izah olunur.",
+       "files": [],
+       "orig": "SQL_Joins"
       },
       {
-       "name": "Joins part 1",
+       "name": "JOIN əməliyyatları 2: çoxşərtli və çoxlu JOIN",
        "lessons": [
         "M11-08",
         "M11-09"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Joins part 1"
       }
      ],
      "topics": [
@@ -309,11 +331,12 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 8 - Joins 2"
     },
     {
      "n": 9,
-     "title": "Session 9 - Praktiki sessiya (Material yoxdur)",
+     "title": "Session 9 - Praktiki sessiya",
      "subtitle": "",
      "original": [],
      "lessons": [
@@ -322,14 +345,15 @@
      ],
      "items": [
       {
-       "name": "Session 9 - Praktiki sessiya (Material yoxdur)",
+       "name": "Praktiki sessiya",
        "lessons": [
         "M04-16",
         "M11-10"
        ],
        "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Session 9 - Praktiki sessiya (Material yoxdur)"
       }
      ],
      "topics": [
@@ -337,15 +361,16 @@
      ],
      "evidence": "fayl yoxdur",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 9 - Praktiki sessiya (Material yoxdur)"
     },
     {
      "n": 10,
      "title": "Session 10 - Joins 3 & Subqueries",
      "subtitle": "",
      "original": [
-      "Joins part 2",
-      "Joins part 3"
+      "NATURAL JOIN, USING, CROSS JOIN",
+      "OUTER JOIN və köhnə JOIN sintaksisi"
      ],
      "lessons": [
       "M11-11",
@@ -355,29 +380,32 @@
      ],
      "items": [
       {
-       "name": "Joins part 2",
+       "name": "NATURAL JOIN, USING, CROSS JOIN",
        "lessons": [
         "M11-11"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Joins part 2"
       },
       {
-       "name": "Joins part 3",
+       "name": "OUTER JOIN və köhnə JOIN sintaksisi",
        "lessons": [
         "M11-12",
         "M11-13"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Joins part 3"
       },
       {
-       "name": "Session 10 - Joins 3 & Subqueries",
+       "name": "Subqueries (daxili sorğular)",
        "lessons": [
         "M11-14"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Session 10 - Joins 3 & Subqueries"
       }
      ],
      "topics": [
@@ -389,15 +417,16 @@
      "gaps": [
       "Subqueries üçün orijinal fayl yoxdur; dərs müəllif tərəfindən yazılıb"
      ],
-     "files": []
+     "files": [],
+     "orig_title": "Session 10 - Joins 3 & Subqueries"
     },
     {
      "n": 11,
      "title": "Session 11 - SET Operators",
      "subtitle": "",
      "original": [
-      "SET operators",
-      "set_operators.sql"
+      "SET operatorlar",
+      "SET operatorlar: nümunə faylı"
      ],
      "lessons": [
       "M11-15",
@@ -405,19 +434,21 @@
      ],
      "items": [
       {
-       "name": "SET operators",
+       "name": "SET operatorlar",
        "lessons": [
         "M11-15",
         "M11-16"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "SET operators"
       },
       {
-       "name": "set_operators.sql",
+       "name": "SET operatorlar: nümunə faylı",
        "lessons": [],
-       "note": "Fayldakı nümunələr SET operators dərslərində istifadə olunub.",
-       "files": []
+       "note": "Nümunələr «SET operatorlar» dərsində istifadə olunur.",
+       "files": [],
+       "orig": "set_operators.sql"
       }
      ],
      "topics": [
@@ -425,11 +456,12 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 11 - SET Operators"
     },
     {
      "n": 12,
-     "title": "Session 12 - Praktiki sessiya (Material yoxdur)",
+     "title": "Session 12 - Praktiki sessiya",
      "subtitle": "",
      "original": [],
      "lessons": [
@@ -437,13 +469,14 @@
      ],
      "items": [
       {
-       "name": "Session 12 - Praktiki sessiya (Material yoxdur)",
+       "name": "Praktiki sessiya",
        "lessons": [
         "M11-17"
        ],
        "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Session 12 - Praktiki sessiya (Material yoxdur)"
       }
      ],
      "topics": [
@@ -451,11 +484,12 @@
      ],
      "evidence": "fayl yoxdur",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 12 - Praktiki sessiya (Material yoxdur)"
     },
     {
      "n": 13,
-     "title": "Session 13 - Praktiki sessiya (Material yoxdur)",
+     "title": "Session 13 - Praktiki sessiya",
      "subtitle": "",
      "original": [],
      "lessons": [
@@ -463,13 +497,14 @@
      ],
      "items": [
       {
-       "name": "Session 13 - Praktiki sessiya (Material yoxdur)",
+       "name": "Praktiki sessiya",
        "lessons": [
         "M11-18"
        ],
        "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Session 13 - Praktiki sessiya (Material yoxdur)"
       }
      ],
      "topics": [
@@ -477,14 +512,15 @@
      ],
      "evidence": "fayl yoxdur",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 13 - Praktiki sessiya (Material yoxdur)"
     },
     {
      "n": 14,
      "title": "Session 14 - Analytic functions",
      "subtitle": "",
      "original": [
-      "Analytic Functions"
+      "Analytic (window) funksiyalar"
      ],
      "lessons": [
       "M11-19",
@@ -493,14 +529,15 @@
      ],
      "items": [
       {
-       "name": "Analytic Functions",
+       "name": "Analytic (window) funksiyalar",
        "lessons": [
         "M11-19",
         "M11-20",
         "M11-21"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Analytic Functions"
       }
      ],
      "topics": [
@@ -508,11 +545,12 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 14 - Analytic functions"
     },
     {
      "n": 15,
-     "title": "Session 15 - Exam",
+     "title": "Session 15 - İmtahan məşqi",
      "subtitle": "",
      "original": [],
      "lessons": [
@@ -520,13 +558,14 @@
      ],
      "items": [
       {
-       "name": "Session 15 - Exam",
+       "name": "İmtahan məşqi",
        "lessons": [
         "M11-22"
        ],
        "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Session 15 - Exam"
       }
      ],
      "topics": [
@@ -534,7 +573,8 @@
      ],
      "evidence": "fayl yoxdur",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 15 - Exam"
     },
     {
      "n": 16,
@@ -553,7 +593,8 @@
         "M11-23"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "SQL müsahibə sualları"
       }
      ],
      "topics": [
@@ -561,11 +602,33 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 16 - Müsahibə sualları"
     }
    ],
    "hiddenExtras": [],
-   "extras": []
+   "extras": [],
+   "career": {
+    "skills": [
+     "SELECT, WHERE, ORDER BY ilə sadə sorğular yaza bilirəm",
+     "NULL və CASE ifadələrini düzgün işlədirəm",
+     "GROUP BY və HAVING fərqini izah edə bilirəm",
+     "INNER, LEFT və digər JOIN növlərini nümunə ilə izah edə bilirəm",
+     "Alt sorğu (subquery) və SET operatorlarını işlədə bilirəm",
+     "Window (analytic) funksiyaları ilə reytinq və kumulyativ cəm hesablaya bilirəm"
+    ],
+    "projects": [
+     "HR bazası üzrə 5–10 hesabat sorğusu (şərhlərlə)",
+     "Departament və maaş analizi: JOIN, GROUP BY və window funksiyaları ilə",
+     "Mini Market bazası üzrə satış KPI sorğuları toplusu"
+    ],
+    "interview": [
+     "Session 16-dakı müsahibə suallarını yüksək səslə cavablandırmağı məşq etdim",
+     "Vaxt ölçməklə 3 praktik SQL tapşırığı həll etdim",
+     "JOIN, GROUP BY və window funksiyalarını sadə dillə izah edə bilirəm",
+     "CV-də SQL bacarıqlarımı konkret layihə nümunələri ilə yazdım"
+    ]
+   }
   },
   {
    "id": "excel",
@@ -575,11 +638,11 @@
    "sessions": [
     {
      "n": 1,
-     "title": "Session 1",
+     "title": "Session 1 - Excel əsasları",
      "subtitle": "",
      "original": [
-      "Dərs 1",
-      "Dərs 1_praktika"
+      "Excel əsasları: interfeys, data daxiletmə, sıralama",
+      "Session 1: praktika faylı"
      ],
      "lessons": [
       "M02-01",
@@ -590,7 +653,7 @@
      ],
      "items": [
       {
-       "name": "Dərs 1",
+       "name": "Excel əsasları: interfeys, data daxiletmə, sıralama",
        "lessons": [
         "M02-01",
         "M02-02",
@@ -600,26 +663,29 @@
        "note": "",
        "files": [
         "x01-01"
-       ]
+       ],
+       "orig": "Dərs 1"
       },
       {
-       "name": "Text to Columns",
+       "name": "Text to Columns (mətni sütunlara bölmə)",
        "lessons": [
         "M12-01"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "authored": true,
        "files": [
         "x01-01"
-       ]
+       ],
+       "orig": "Text to Columns"
       },
       {
-       "name": "Dərs 1_praktika",
+       "name": "Session 1: praktika faylı",
        "lessons": [],
-       "note": "Orijinal praktika faylı yüklənə bilər. Dərslərdəki tapşırıqlar ayrıca (öz datası ilə) yazılıb.",
+       "note": "Praktika faylı yuxarıdakı «Praktika faylları» bölməsindən yüklənə bilər.",
        "files": [
         "x01-02"
-       ]
+       ],
+       "orig": "Dərs 1_praktika"
       }
      ],
      "topics": [
@@ -635,15 +701,16 @@
      "files": [
       "x01-01",
       "x01-02"
-     ]
+     ],
+     "orig_title": "Session 1"
     },
     {
      "n": 2,
-     "title": "Session 2",
+     "title": "Session 2 - Mətn funksiyaları və data təmizləmə",
      "subtitle": "",
      "original": [
-      "Dərs 2",
-      "Dərs 2_praktika"
+      "Mətn funksiyaları",
+      "Session 2: praktika faylı"
      ],
      "lessons": [
       "M02-07",
@@ -652,44 +719,48 @@
      ],
      "items": [
       {
-       "name": "Dərs 2",
+       "name": "Mətn funksiyaları",
        "lessons": [
         "M02-07"
        ],
        "note": "",
        "files": [
         "x02-01"
-       ]
+       ],
+       "orig": "Dərs 2"
       },
       {
-       "name": "Remove Duplicates",
+       "name": "Remove Duplicates (təkrarların silinməsi)",
        "lessons": [
         "M12-02"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "authored": true,
        "files": [
         "x02-01"
-       ]
+       ],
+       "orig": "Remove Duplicates"
       },
       {
        "name": "Paste Special",
        "lessons": [
         "M12-03"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "authored": true,
        "files": [
         "x02-01"
-       ]
+       ],
+       "orig": "Paste Special"
       },
       {
-       "name": "Dərs 2_praktika",
+       "name": "Session 2: praktika faylı",
        "lessons": [],
-       "note": "Orijinal praktika faylı yüklənə bilər. Dərslərdəki tapşırıqlar ayrıca (öz datası ilə) yazılıb.",
+       "note": "Praktika faylı yuxarıdakı «Praktika faylları» bölməsindən yüklənə bilər.",
        "files": [
         "x02-02"
-       ]
+       ],
+       "orig": "Dərs 2_praktika"
       }
      ],
      "topics": [
@@ -705,15 +776,16 @@
      "files": [
       "x02-01",
       "x02-02"
-     ]
+     ],
+     "orig_title": "Session 2"
     },
     {
      "n": 3,
-     "title": "Session 3",
+     "title": "Session 3 - Məntiqi və tarix funksiyaları",
      "subtitle": "",
      "original": [
-      "Dərs 3",
-      "Dərs 3_praktika"
+      "Məntiqi, xəta və tarix funksiyaları",
+      "Session 3: praktika faylı"
      ],
      "lessons": [
       "M02-08",
@@ -722,7 +794,7 @@
      ],
      "items": [
       {
-       "name": "Dərs 3",
+       "name": "Məntiqi, xəta və tarix funksiyaları",
        "lessons": [
         "M02-08",
         "M02-13",
@@ -731,15 +803,17 @@
        "note": "",
        "files": [
         "x03-01"
-       ]
+       ],
+       "orig": "Dərs 3"
       },
       {
-       "name": "Dərs 3_praktika",
+       "name": "Session 3: praktika faylı",
        "lessons": [],
-       "note": "Orijinal praktika faylı (adı orijinalda belədir: «Dərs 3_praktika.xlsx surəti.xlsx») yüklənə bilər. Dərslərdəki tapşırıqlar ayrıca yazılıb.",
+       "note": "Praktika faylı yuxarıdakı «Praktika faylları» bölməsindən yüklənə bilər.",
        "files": [
         "x03-02"
-       ]
+       ],
+       "orig": "Dərs 3_praktika"
       }
      ],
      "topics": [
@@ -753,15 +827,16 @@
      "files": [
       "x03-01",
       "x03-02"
-     ]
+     ],
+     "orig_title": "Session 3"
     },
     {
      "n": 4,
-     "title": "Session 4",
+     "title": "Session 4 - İstinadlar və şərti funksiyalar",
      "subtitle": "",
      "original": [
-      "Dərs 4",
-      "Dərs 4_praktika"
+      "İstinadlar, şərti aqreqatlar və Data Validation",
+      "Session 4: praktika faylı"
      ],
      "lessons": [
       "M02-06",
@@ -770,7 +845,7 @@
      ],
      "items": [
       {
-       "name": "Dərs 4",
+       "name": "İstinadlar, şərti aqreqatlar və Data Validation",
        "lessons": [
         "M02-06",
         "M02-10",
@@ -779,15 +854,17 @@
        "note": "",
        "files": [
         "x04-01"
-       ]
+       ],
+       "orig": "Dərs 4"
       },
       {
-       "name": "Dərs 4_praktika",
+       "name": "Session 4: praktika faylı",
        "lessons": [],
-       "note": "Orijinal praktika faylı yüklənə bilər (orijinalda eyni məzmunlu «surəti» nüsxəsi də var). Dərslərdəki tapşırıqlar ayrıca yazılıb.",
+       "note": "Praktika faylı yuxarıdakı «Praktika faylları» bölməsindən yüklənə bilər.",
        "files": [
         "x04-02"
-       ]
+       ],
+       "orig": "Dərs 4_praktika"
       }
      ],
      "topics": [
@@ -801,15 +878,16 @@
      "files": [
       "x04-01",
       "x04-02"
-     ]
+     ],
+     "orig_title": "Session 4"
     },
     {
      "n": 5,
-     "title": "Session 5",
+     "title": "Session 5 - Axtarış funksiyaları",
      "subtitle": "",
      "original": [
-      "Dərs 5",
-      "Dərs 5_praktika"
+      "Axtarış funksiyaları: VLOOKUP, XLOOKUP, INDEX/MATCH",
+      "Session 5: praktika faylı"
      ],
      "lessons": [
       "M02-11",
@@ -817,7 +895,7 @@
      ],
      "items": [
       {
-       "name": "Dərs 5",
+       "name": "Axtarış funksiyaları: VLOOKUP, XLOOKUP, INDEX/MATCH",
        "lessons": [
         "M02-11",
         "M02-12"
@@ -825,15 +903,17 @@
        "note": "",
        "files": [
         "x05-01"
-       ]
+       ],
+       "orig": "Dərs 5"
       },
       {
-       "name": "Dərs 5_praktika",
+       "name": "Session 5: praktika faylı",
        "lessons": [],
-       "note": "Orijinal praktika faylı yüklənə bilər. Dərslərdəki tapşırıqlar ayrıca (öz datası ilə) yazılıb.",
+       "note": "Praktika faylı yuxarıdakı «Praktika faylları» bölməsindən yüklənə bilər.",
        "files": [
         "x05-02"
-       ]
+       ],
+       "orig": "Dərs 5_praktika"
       }
      ],
      "topics": [
@@ -847,37 +927,40 @@
      "files": [
       "x05-01",
       "x05-02"
-     ]
+     ],
+     "orig_title": "Session 5"
     },
     {
      "n": 6,
-     "title": "Session 6",
+     "title": "Session 6 - Excel Tables və Named Ranges",
      "subtitle": "",
      "original": [
-      "Dərs 6",
-      "Dərs 6 - praktika"
+      "Excel Tables və Named Ranges",
+      "Session 6: praktika faylı"
      ],
      "lessons": [
       "M02-04"
      ],
      "items": [
       {
-       "name": "Dərs 6",
+       "name": "Excel Tables və Named Ranges",
        "lessons": [
         "M02-04"
        ],
        "note": "",
        "files": [
         "x06-02"
-       ]
+       ],
+       "orig": "Dərs 6"
       },
       {
-       "name": "Dərs 6 - praktika",
+       "name": "Session 6: praktika faylı",
        "lessons": [],
-       "note": "Orijinal praktika faylı yüklənə bilər. Dərslərdəki tapşırıqlar ayrıca (öz datası ilə) yazılıb.",
+       "note": "Praktika faylı yuxarıdakı «Praktika faylları» bölməsindən yüklənə bilər.",
        "files": [
         "x06-01"
-       ]
+       ],
+       "orig": "Dərs 6 - praktika"
       }
      ],
      "topics": [
@@ -891,14 +974,15 @@
      "files": [
       "x06-02",
       "x06-01"
-     ]
+     ],
+     "orig_title": "Session 6"
     },
     {
      "n": 7,
-     "title": "Session 7",
+     "title": "Session 7 - Pivot Table və diaqramlar",
      "subtitle": "",
      "original": [
-      "Ders 7"
+      "Pivot Table və diaqramlar"
      ],
      "lessons": [
       "M03-01",
@@ -909,7 +993,7 @@
      ],
      "items": [
       {
-       "name": "Ders 7",
+       "name": "Pivot Table və diaqramlar",
        "lessons": [
         "M03-01",
         "M03-02",
@@ -920,7 +1004,8 @@
        "note": "",
        "files": [
         "x07-01"
-       ]
+       ],
+       "orig": "Ders 7"
       }
      ],
      "topics": [
@@ -932,15 +1017,16 @@
      ],
      "files": [
       "x07-01"
-     ]
+     ],
+     "orig_title": "Session 7"
     },
     {
      "n": 8,
      "title": "Session 8 - Power Query Editor 1",
      "subtitle": "",
      "original": [
-      "Clean data",
-      "Task1"
+      "Power Query: import və data təmizləmə",
+      "Session 8: tapşırıq faylı"
      ],
      "lessons": [
       "M03-07",
@@ -948,7 +1034,7 @@
      ],
      "items": [
       {
-       "name": "Clean data",
+       "name": "Power Query: import və data təmizləmə",
        "lessons": [
         "M03-07",
         "M03-08"
@@ -956,15 +1042,17 @@
        "note": "",
        "files": [
         "x08-01"
-       ]
+       ],
+       "orig": "Clean data"
       },
       {
-       "name": "Task1",
+       "name": "Session 8: tapşırıq faylı",
        "lessons": [],
-       "note": "Orijinal fayl yüklənə bilər; bu fayl üçün ayrıca dərs hazırlanmayıb (Session-un Power Query dərslərinə bax).",
+       "note": "Praktika faylı yuxarıdakı «Praktika faylları» bölməsindən yüklənə bilər.",
        "files": [
         "x08-02"
-       ]
+       ],
+       "orig": "Task1"
       }
      ],
      "topics": [
@@ -978,16 +1066,17 @@
      "files": [
       "x08-01",
       "x08-02"
-     ]
+     ],
+     "orig_title": "Session 8 - Power Query Editor 1"
     },
     {
      "n": 9,
      "title": "Session 9 - Power Query Editor 2",
      "subtitle": "",
      "original": [
-      "PowerBI-Data",
-      "S 2-questions",
-      "Sessiya 2 task"
+      "Power Query: Append, Merge və Data Model",
+      "Session 9: sual faylı",
+      "Session 9: tapşırıq faylı"
      ],
      "lessons": [
       "M03-09",
@@ -996,7 +1085,7 @@
      ],
      "items": [
       {
-       "name": "PowerBI-Data",
+       "name": "Power Query: Append, Merge və Data Model",
        "lessons": [
         "M03-09",
         "M03-10",
@@ -1021,23 +1110,26 @@
         "x09-17",
         "x09-18",
         "x09-19"
-       ]
+       ],
+       "orig": "PowerBI-Data"
       },
       {
-       "name": "S 2-questions",
+       "name": "Session 9: sual faylı",
        "lessons": [],
-       "note": "Orijinal fayl yüklənə bilər; bu fayl üçün ayrıca dərs hazırlanmayıb (Session-un Power Query dərslərinə bax).",
+       "note": "Praktika faylı yuxarıdakı «Praktika faylları» bölməsindən yüklənə bilər.",
        "files": [
         "x09-01"
-       ]
+       ],
+       "orig": "S 2-questions"
       },
       {
-       "name": "Sessiya 2 task",
+       "name": "Session 9: tapşırıq faylı",
        "lessons": [],
-       "note": "Orijinal fayl yüklənə bilər; bu fayl üçün ayrıca dərs hazırlanmayıb (Session-un Power Query dərslərinə bax).",
+       "note": "Praktika faylı yuxarıdakı «Praktika faylları» bölməsindən yüklənə bilər.",
        "files": [
         "x09-02"
-       ]
+       ],
+       "orig": "Sessiya 2 task"
       }
      ],
      "topics": [
@@ -1075,7 +1167,8 @@
       "x09-19",
       "x09-01",
       "x09-02"
-     ]
+     ],
+     "orig_title": "Session 9 - Power Query Editor 2"
     },
     {
      "n": 10,
@@ -1089,7 +1182,7 @@
      ],
      "items": [
       {
-       "name": "Session 10 - Power BI Desktop",
+       "name": "Power BI Desktop: interfeys, data və model",
        "lessons": [
         "M10-01",
         "M10-02",
@@ -1099,7 +1192,8 @@
        "files": [
         "x09-05"
        ],
-       "authored": true
+       "authored": true,
+       "orig": "Session 10 - Power BI Desktop"
       }
      ],
      "refFilesNote": "Bu fayl orijinalda Session 9 qovluğunda tapılıb; Power BI günlərinin datası olması TƏXMİNDİR (Session 10–13 qovluqları boşdur).",
@@ -1113,7 +1207,8 @@
      ],
      "files": [
       "x09-05"
-     ]
+     ],
+     "orig_title": "Session 10 - Power BI Desktop"
     },
     {
      "n": 11,
@@ -1127,7 +1222,7 @@
      ],
      "items": [
       {
-       "name": "Session 11 - Power BI Visualization",
+       "name": "Vizuallar və idarəetmə paneli (dashboard) dizaynı",
        "lessons": [
         "M10-04",
         "M10-05",
@@ -1137,7 +1232,8 @@
        "files": [
         "x09-16"
        ],
-       "authored": true
+       "authored": true,
+       "orig": "Session 11 - Power BI Visualization"
       }
      ],
      "refFilesNote": "Bu fayl orijinalda Session 9 qovluğunda tapılıb; Power BI günlərinin datası olması TƏXMİNDİR (Session 10–13 qovluqları boşdur).",
@@ -1150,7 +1246,8 @@
      ],
      "files": [
       "x09-16"
-     ]
+     ],
+     "orig_title": "Session 11 - Power BI Visualization"
     },
     {
      "n": 12,
@@ -1164,7 +1261,7 @@
      ],
      "items": [
       {
-       "name": "Session 12 - Power BI DAX functions",
+       "name": "DAX funksiyaları və time intelligence",
        "lessons": [
         "M10-07",
         "M10-08",
@@ -1174,7 +1271,8 @@
        "files": [
         "x09-16"
        ],
-       "authored": true
+       "authored": true,
+       "orig": "Session 12 - Power BI DAX functions"
       }
      ],
      "refFilesNote": "Bu fayl orijinalda Session 9 qovluğunda tapılıb; Power BI günlərinin datası olması TƏXMİNDİR (Session 10–13 qovluqları boşdur).",
@@ -1187,7 +1285,8 @@
      ],
      "files": [
       "x09-16"
-     ]
+     ],
+     "orig_title": "Session 12 - Power BI DAX functions"
     },
     {
      "n": 13,
@@ -1201,7 +1300,7 @@
      ],
      "items": [
       {
-       "name": "Session 13 - Power BI Overall",
+       "name": "Layihə, yayımlama və keyfiyyət yoxlaması",
        "lessons": [
         "M10-10",
         "M10-11",
@@ -1211,7 +1310,8 @@
        "files": [
         "x09-16"
        ],
-       "authored": true
+       "authored": true,
+       "orig": "Session 13 - Power BI Overall"
       }
      ],
      "refFilesNote": "Bu fayl orijinalda Session 9 qovluğunda tapılıb; Power BI günlərinin datası olması TƏXMİNDİR (Session 10–13 qovluqları boşdur).",
@@ -1224,7 +1324,8 @@
      ],
      "files": [
       "x09-16"
-     ]
+     ],
+     "orig_title": "Session 13 - Power BI Overall"
     }
    ],
    "hiddenExtras": [
@@ -1245,7 +1346,28 @@
      "from": 8,
      "to": 13
     }
-   ]
+   ],
+   "career": {
+    "skills": [
+     "Düsturlar, mütləq və nisbi istinadlar, məntiqi və axtarış funksiyaları",
+     "SUMIFS / COUNTIFS və tarix funksiyaları",
+     "Excel Table və Pivot Table ilə xülasə hesabat",
+     "Power Query ilə məlumatların təmizlənməsi, Append və Merge",
+     "Power BI-da data model, əlaqələr və əsas DAX measure-ləri",
+     "Oxunaqlı idarəetmə paneli (dashboard) hazırlamaq"
+    ],
+    "projects": [
+     "Pivot Table və diaqramlı bir səhifəlik satış hesabatı (Excel)",
+     "Power Query ilə təmizlənmiş və birləşdirilmiş data faylı",
+     "Power BI-da satış idarəetmə paneli (dashboard): ekran görüntüləri və qısa şərhlə"
+    ],
+    "interview": [
+     "VLOOKUP və XLOOKUP fərqini nümunə ilə izah edə bilirəm",
+     "Pivot Table-ı sıfırdan qurub nəticəni şərh edə bilirəm",
+     "Star schema və DAX measure anlayışını sadə dillə izah edə bilirəm",
+     "Portfel layihələrimi qısa təqdimat (3–5 dəqiqə) şəklində danışa bilirəm"
+    ]
+   }
   },
   {
    "id": "python",
@@ -1255,14 +1377,14 @@
    "sessions": [
     {
      "n": 1,
-     "title": "Session 1",
+     "title": "Session 1 - Python əsasları",
      "subtitle": "",
      "original": [
-      "Print command",
-      "Variables",
-      "Data types (int and float)",
-      "Text data types (str)",
-      "Boolean type"
+      "print, şərhlər və ilk proqram",
+      "Dəyişənlər",
+      "Rəqəm tipləri (int, float)",
+      "Mətn tipi (str)",
+      "Məntiqi tip (bool)"
      ],
      "lessons": [
       "M05-01",
@@ -1270,38 +1392,43 @@
      ],
      "items": [
       {
-       "name": "Print command",
+       "name": "print, şərhlər və ilk proqram",
        "lessons": [
         "M05-01"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Print command"
       },
       {
-       "name": "Variables",
+       "name": "Dəyişənlər",
        "lessons": [
         "M05-02"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Variables"
       },
       {
-       "name": "Data types (int and float)",
+       "name": "Rəqəm tipləri (int, float)",
        "lessons": [],
-       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
-       "files": []
+       "note": "Bu mövzu yuxarıdakı dərsdə izah olunur.",
+       "files": [],
+       "orig": "Data types (int and float)"
       },
       {
-       "name": "Text data types (str)",
+       "name": "Mətn tipi (str)",
        "lessons": [],
-       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
-       "files": []
+       "note": "Bu mövzu yuxarıdakı dərsdə izah olunur.",
+       "files": [],
+       "orig": "Text data types (str)"
       },
       {
-       "name": "Boolean type",
+       "name": "Məntiqi tip (bool)",
        "lessons": [],
-       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
-       "files": []
+       "note": "Bu mövzu yuxarıdakı dərsdə izah olunur.",
+       "files": [],
+       "orig": "Boolean type"
       }
      ],
      "topics": [
@@ -1313,33 +1440,36 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 1"
     },
     {
      "n": 2,
-     "title": "Session 2",
+     "title": "Session 2 - Operatorlar və mətn formatlama",
      "subtitle": "",
      "original": [
-      "Python Operators",
-      "String formatting (F-Strings) & String"
+      "Operatorlar",
+      "Mətn formatlama (f-string)"
      ],
      "lessons": [
       "M05-03"
      ],
      "items": [
       {
-       "name": "Python Operators",
+       "name": "Operatorlar",
        "lessons": [
         "M05-03"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Python Operators"
       },
       {
-       "name": "String formatting (F-Strings) & String",
+       "name": "Mətn formatlama (f-string)",
        "lessons": [],
-       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
-       "files": []
+       "note": "Bu mövzu yuxarıdakı dərsdə izah olunur.",
+       "files": [],
+       "orig": "String formatting (F-Strings) & String"
       }
      ],
      "topics": [
@@ -1348,16 +1478,17 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 2"
     },
     {
      "n": 3,
-     "title": "Session 3",
+     "title": "Session 3 - list, set və tuple",
      "subtitle": "",
      "original": [
-      "Data type - List",
-      "List methods",
-      "Set and set methods"
+      "list (siyahı)",
+      "list metodları",
+      "set (çoxluq) və tuple"
      ],
      "lessons": [
       "M05-04",
@@ -1365,26 +1496,29 @@
      ],
      "items": [
       {
-       "name": "Data type - List",
+       "name": "list (siyahı)",
        "lessons": [
         "M05-04"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Data type - List"
       },
       {
-       "name": "List methods",
+       "name": "list metodları",
        "lessons": [],
-       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
-       "files": []
+       "note": "Bu mövzu yuxarıdakı dərsdə izah olunur.",
+       "files": [],
+       "orig": "List methods"
       },
       {
-       "name": "Set and set methods",
+       "name": "set (çoxluq) və tuple",
        "lessons": [
         "M05-05"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Set and set methods"
       }
      ],
      "topics": [
@@ -1394,40 +1528,44 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 3"
     },
     {
      "n": 4,
-     "title": "Session 4",
+     "title": "Session 4 - dict və tuple",
      "subtitle": "",
      "original": [
-      "Dictionary and dictionary methods",
-      "Tuple and tuple methods",
-      "Task1"
+      "dict (lüğət) və metodları",
+      "tuple və metodları",
+      "Tapşırıq 1"
      ],
      "lessons": [
       "M05-06"
      ],
      "items": [
       {
-       "name": "Dictionary and dictionary methods",
+       "name": "dict (lüğət) və metodları",
        "lessons": [
         "M05-06"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Dictionary and dictionary methods"
       },
       {
-       "name": "Tuple and tuple methods",
+       "name": "tuple və metodları",
        "lessons": [],
        "note": "Tuple mövzusu Session 3-dəki set və tuple dərsində keçilir.",
-       "files": []
+       "files": [],
+       "orig": "Tuple and tuple methods"
       },
       {
-       "name": "Task1",
+       "name": "Tapşırıq 1",
        "lessons": [],
-       "note": "",
-       "files": []
+       "note": "Bu mövzu üçün ayrıca dərs yoxdur; praktika üçün laboratoriyadan istifadə edə bilərsiniz.",
+       "files": [],
+       "orig": "Task1"
       }
      ],
      "topics": [
@@ -1437,16 +1575,17 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 4"
     },
     {
      "n": 5,
-     "title": "Session 5",
+     "title": "Session 5 - Şərtlər və dövrlər",
      "subtitle": "",
      "original": [
-      "if _ else _ elif",
-      "Python loops",
-      "Match function"
+      "Şərt operatorları (if / elif / else)",
+      "Dövrlər (for, while)",
+      "match ifadəsi"
      ],
      "lessons": [
       "M05-07",
@@ -1454,26 +1593,29 @@
      ],
      "items": [
       {
-       "name": "if _ else _ elif",
+       "name": "Şərt operatorları (if / elif / else)",
        "lessons": [
         "M05-07"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "if _ else _ elif"
       },
       {
-       "name": "Python loops",
+       "name": "Dövrlər (for, while)",
        "lessons": [
         "M05-08"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Python loops"
       },
       {
-       "name": "Match function",
+       "name": "match ifadəsi",
        "lessons": [],
-       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
-       "files": []
+       "note": "Bu mövzu yuxarıdakı dərsdə izah olunur.",
+       "files": [],
+       "orig": "Match function"
       }
      ],
      "topics": [
@@ -1483,16 +1625,17 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 5"
     },
     {
      "n": 6,
-     "title": "Session 6",
+     "title": "Session 6 - break, range, zip, enumerate",
      "subtitle": "",
      "original": [
-      "Break, Pass and Continue",
-      "Range, zip and enumerate",
-      "Task2"
+      "break, continue, pass",
+      "range, zip, enumerate",
+      "Tapşırıq 2"
      ],
      "lessons": [
       "M12-04",
@@ -1500,29 +1643,32 @@
      ],
      "items": [
       {
-       "name": "Break, Pass and Continue",
+       "name": "break, continue, pass",
        "lessons": [
         "M12-04"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Break, Pass and Continue"
       },
       {
-       "name": "Range, zip and enumerate",
+       "name": "range, zip, enumerate",
        "lessons": [
         "M12-05"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Range, zip and enumerate"
       },
       {
-       "name": "Task2",
+       "name": "Tapşırıq 2",
        "lessons": [],
-       "note": "Task2 tapşırıqları «Range, zip and enumerate» dərsinin sonunda (aylıq cəm, ən yüksək satışlar, plan-fakt) həll olunur.",
+       "note": "Tapşırıqlar «range, zip, enumerate» dərsinin sonunda həll olunur.",
        "files": [],
-       "authored": false
+       "authored": false,
+       "orig": "Task2"
       }
      ],
      "topics": [
@@ -1532,17 +1678,18 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 6"
     },
     {
      "n": 7,
-     "title": "Session 7",
+     "title": "Session 7 - Funksiyalar və fayllar",
      "subtitle": "",
      "original": [
-      "Python functions - part 1",
-      "Python functions - part 2",
-      "user input() function",
-      "Task3"
+      "Funksiyalar 1",
+      "Funksiyalar 2",
+      "İstifadəçi girişi (input) və fayllar",
+      "Tapşırıq 3"
      ],
      "lessons": [
       "M05-09",
@@ -1550,32 +1697,36 @@
      ],
      "items": [
       {
-       "name": "Python functions - part 1",
+       "name": "Funksiyalar 1",
        "lessons": [
         "M05-09"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Python functions - part 1"
       },
       {
-       "name": "Python functions - part 2",
+       "name": "Funksiyalar 2",
        "lessons": [],
-       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
-       "files": []
+       "note": "Bu mövzu yuxarıdakı dərsdə izah olunur.",
+       "files": [],
+       "orig": "Python functions - part 2"
       },
       {
-       "name": "user input() function",
+       "name": "İstifadəçi girişi (input) və fayllar",
        "lessons": [
         "M05-10"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "user input() function"
       },
       {
-       "name": "Task3",
+       "name": "Tapşırıq 3",
        "lessons": [],
-       "note": "",
-       "files": []
+       "note": "Bu mövzu üçün ayrıca dərs yoxdur; praktika üçün laboratoriyadan istifadə edə bilərsiniz.",
+       "files": [],
+       "orig": "Task3"
       }
      ],
      "topics": [
@@ -1585,40 +1736,44 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 7"
     },
     {
      "n": 8,
-     "title": "Session 8",
+     "title": "Session 8 - Xəta idarəsi",
      "subtitle": "",
      "original": [
-      "Try - except - finally",
-      "try-except",
-      "try-except task"
+      "Xəta idarəsi: try / except / finally",
+      "try / except nümunələri",
+      "Xəta idarəsi tapşırığı"
      ],
      "lessons": [
       "M05-11"
      ],
      "items": [
       {
-       "name": "Try - except - finally",
+       "name": "Xəta idarəsi: try / except / finally",
        "lessons": [
         "M05-11"
        ],
        "note": "",
-       "files": []
+       "files": [],
+       "orig": "Try - except - finally"
       },
       {
-       "name": "try-except",
+       "name": "try / except nümunələri",
        "lessons": [],
-       "note": "Bu mövzu yuxarıdakı dərsə daxildir.",
-       "files": []
+       "note": "Bu mövzu yuxarıdakı dərsdə izah olunur.",
+       "files": [],
+       "orig": "try-except"
       },
       {
-       "name": "try-except task",
+       "name": "Xəta idarəsi tapşırığı",
        "lessons": [],
-       "note": "",
-       "files": []
+       "note": "Bu mövzu üçün ayrıca dərs yoxdur; praktika üçün laboratoriyadan istifadə edə bilərsiniz.",
+       "files": [],
+       "orig": "try-except task"
       }
      ],
      "topics": [
@@ -1627,19 +1782,20 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 8"
     },
     {
      "n": 9,
-     "title": "Session 9",
+     "title": "Session 9 - NumPy",
      "subtitle": "",
      "original": [
-      "Numpy modul ve Array yaradilmasi",
-      "Array indeksleshdirme ve slicing",
-      "Array uzerinde emeliyyatlar",
-      "Numpy random ve ufunc",
-      "Numpy set operations",
-      "NumPy task"
+      "NumPy: massivin yaradılması",
+      "NumPy: indeksləmə və slicing",
+      "NumPy: massiv əməliyyatları",
+      "NumPy: random və ufunc",
+      "NumPy: çoxluq əməliyyatları",
+      "NumPy tapşırığı"
      ],
      "lessons": [
       "M12-06",
@@ -1648,49 +1804,55 @@
      ],
      "items": [
       {
-       "name": "Numpy modul ve Array yaradilmasi",
+       "name": "NumPy: massivin yaradılması",
        "lessons": [
         "M12-06"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Numpy modul ve Array yaradilmasi"
       },
       {
-       "name": "Array indeksleshdirme ve slicing",
+       "name": "NumPy: indeksləmə və slicing",
        "lessons": [],
-       "note": "Bu mövzu «Numpy modul ve Array yaradilmasi» dərsində birlikdə izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «NumPy: massivin yaradılması» dərsində izah olunur.",
+       "files": [],
+       "orig": "Array indeksleshdirme ve slicing"
       },
       {
-       "name": "Array uzerinde emeliyyatlar",
+       "name": "NumPy: massiv əməliyyatları",
        "lessons": [
         "M12-07"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Array uzerinde emeliyyatlar"
       },
       {
-       "name": "Numpy random ve ufunc",
+       "name": "NumPy: random və ufunc",
        "lessons": [
         "M12-08"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Numpy random ve ufunc"
       },
       {
-       "name": "Numpy set operations",
+       "name": "NumPy: çoxluq əməliyyatları",
        "lessons": [],
-       "note": "Bu mövzu «Numpy random ve ufunc» dərsində izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «NumPy: random və ufunc» dərsində izah olunur.",
+       "files": [],
+       "orig": "Numpy set operations"
       },
       {
-       "name": "NumPy task",
+       "name": "NumPy tapşırığı",
        "lessons": [],
-       "note": "Bu mövzu «Numpy random ve ufunc» dərsində izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «NumPy: random və ufunc» dərsində izah olunur.",
+       "files": [],
+       "orig": "NumPy task"
       }
      ],
      "topics": [
@@ -1698,18 +1860,19 @@
      ],
      "evidence": "fayl",
      "gaps": [],
-     "files": []
+     "files": [],
+     "orig_title": "Session 9"
     },
     {
      "n": 10,
-     "title": "Session 10",
+     "title": "Session 10 - Pandas 1",
      "subtitle": "",
      "original": [
-      "Pandas#1",
-      "Pandas#2 DataFrames and series",
-      "Pandas#3 Indexes",
-      "Pandas#4 Filter",
-      "Pandas#5 update value"
+      "Pandas: Series və DataFrame",
+      "Pandas: DataFrame və Series əməliyyatları",
+      "Pandas: indekslər",
+      "Pandas: filtrləmə",
+      "Pandas: dəyərlərin yenilənməsi"
      ],
      "lessons": [
       "M12-09",
@@ -1717,40 +1880,45 @@
      ],
      "items": [
       {
-       "name": "Pandas#1",
+       "name": "Pandas: Series və DataFrame",
        "lessons": [
         "M12-09"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Pandas#1"
       },
       {
-       "name": "Pandas#2 DataFrames and series",
+       "name": "Pandas: DataFrame və Series əməliyyatları",
        "lessons": [],
-       "note": "Bu mövzu «Pandas#1» dərsində birlikdə izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «Pandas: Series və DataFrame» dərsində izah olunur.",
+       "files": [],
+       "orig": "Pandas#2 DataFrames and series"
       },
       {
-       "name": "Pandas#3 Indexes",
+       "name": "Pandas: indekslər",
        "lessons": [],
-       "note": "Bu mövzu «Pandas#1» dərsində birlikdə izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «Pandas: Series və DataFrame» dərsində izah olunur.",
+       "files": [],
+       "orig": "Pandas#3 Indexes"
       },
       {
-       "name": "Pandas#4 Filter",
+       "name": "Pandas: filtrləmə",
        "lessons": [
         "M12-10"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Pandas#4 Filter"
       },
       {
-       "name": "Pandas#5 update value",
+       "name": "Pandas: dəyərlərin yenilənməsi",
        "lessons": [],
-       "note": "Bu mövzu «Pandas#4 Filter» dərsində izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «Pandas: filtrləmə» dərsində izah olunur.",
+       "files": [],
+       "orig": "Pandas#5 update value"
       }
      ],
      "folder": "Session 10-11",
@@ -1761,18 +1929,19 @@
      "gaps": [
       "Orijinalda «Session 10-11» tək qovluqdur, RECORDS-da isə iki ayrı gündür; #1–#5 / #6–#10 bölgüsü TƏXMİNDİR"
      ],
-     "files": []
+     "files": [],
+     "orig_title": "Session 10"
     },
     {
      "n": 11,
-     "title": "Session 11",
+     "title": "Session 11 - Pandas 2",
      "subtitle": "",
      "original": [
-      "Pandas#6 addcolrow",
-      "Pandas#7 sort_values",
-      "Pandas#8 Grouping",
-      "Pandas#9 cleaning",
-      "Pandas#10 Date"
+      "Pandas: sütun və sətir əlavə etmək",
+      "Pandas: sıralama (sort_values)",
+      "Pandas: qruplaşdırma (groupby)",
+      "Pandas: məlumatların təmizlənməsi (data cleaning)",
+      "Pandas: tarixlərlə iş"
      ],
      "lessons": [
       "M12-11",
@@ -1781,43 +1950,48 @@
      ],
      "items": [
       {
-       "name": "Pandas#6 addcolrow",
+       "name": "Pandas: sütun və sətir əlavə etmək",
        "lessons": [
         "M12-11"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Pandas#6 addcolrow"
       },
       {
-       "name": "Pandas#7 sort_values",
+       "name": "Pandas: sıralama (sort_values)",
        "lessons": [],
-       "note": "Bu mövzu «Pandas#6 addcolrow» dərsində izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «Pandas: sütun və sətir əlavə etmək» dərsində izah olunur.",
+       "files": [],
+       "orig": "Pandas#7 sort_values"
       },
       {
-       "name": "Pandas#8 Grouping",
+       "name": "Pandas: qruplaşdırma (groupby)",
        "lessons": [
         "M12-12"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Pandas#8 Grouping"
       },
       {
-       "name": "Pandas#9 cleaning",
+       "name": "Pandas: məlumatların təmizlənməsi (data cleaning)",
        "lessons": [
         "M12-13"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Pandas#9 cleaning"
       },
       {
-       "name": "Pandas#10 Date",
+       "name": "Pandas: tarixlərlə iş",
        "lessons": [],
-       "note": "Bu mövzu «Pandas#9 cleaning» dərsində izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «Pandas: məlumatların təmizlənməsi (data cleaning)» dərsində izah olunur.",
+       "files": [],
+       "orig": "Pandas#10 Date"
       }
      ],
      "folder": "Session 10-11",
@@ -1828,55 +2002,61 @@
      "gaps": [
       "Bölgü təxmindir (yuxarıya bax)"
      ],
-     "files": []
+     "files": [],
+     "orig_title": "Session 11"
     },
     {
      "n": 12,
-     "title": "Session 12",
+     "title": "Session 12 - Matplotlib 1",
      "subtitle": "",
      "original": [
-      "Matplotlib#1 linechart",
-      "#2 barchart",
-      "#3 Piechart",
-      "#4",
-      "#5 Linespace"
+      "Matplotlib: xətt qrafiki",
+      "Matplotlib: sütun qrafiki",
+      "Matplotlib: dairə qrafiki",
+      "Matplotlib: əlavə qrafik nümunələri",
+      "Matplotlib: linspace"
      ],
      "lessons": [
       "M12-14"
      ],
      "items": [
       {
-       "name": "Matplotlib#1 linechart",
+       "name": "Matplotlib: xətt qrafiki",
        "lessons": [
         "M12-14"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "Matplotlib#1 linechart"
       },
       {
-       "name": "#2 barchart",
+       "name": "Matplotlib: sütun qrafiki",
        "lessons": [],
-       "note": "«sütun» «Matplotlib#1 linechart» dərsində izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «Matplotlib: xətt qrafiki» dərsində izah olunur.",
+       "files": [],
+       "orig": "#2 barchart"
       },
       {
-       "name": "#3 Piechart",
+       "name": "Matplotlib: dairə qrafiki",
        "lessons": [],
-       "note": "«dairə» «Matplotlib#1 linechart» dərsində izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «Matplotlib: xətt qrafiki» dərsində izah olunur.",
+       "files": [],
+       "orig": "#3 Piechart"
       },
       {
-       "name": "#4",
+       "name": "Matplotlib: əlavə qrafik nümunələri",
        "lessons": [],
-       "note": "Orijinal notebook-un məzmunu təsdiqlənməyib; bu mövzu üçün dərs yazılmayıb.",
-       "files": []
+       "note": "Bu mövzu üçün ayrıca dərs yoxdur; əvvəlki qrafik dərslərinə baxın.",
+       "files": [],
+       "orig": "#4"
       },
       {
-       "name": "#5 Linespace",
+       "name": "Matplotlib: linspace",
        "lessons": [],
-       "note": "«linspace» «Matplotlib#1 linechart» dərsində izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «Matplotlib: xətt qrafiki» dərsində izah olunur.",
+       "files": [],
+       "orig": "#5 Linespace"
       }
      ],
      "folder": "Session 12 - 13",
@@ -1887,19 +2067,20 @@
      "gaps": [
       "Orijinalda «Session 12 - 13» tək qovluqdur, RECORDS-da iki gündür; bölgü TƏXMİNDİR"
      ],
-     "files": []
+     "files": [],
+     "orig_title": "Session 12"
     },
     {
      "n": 13,
-     "title": "Session 13",
+     "title": "Session 13 - Matplotlib 2 və mini-layihə",
      "subtitle": "",
      "original": [
-      "#6 Hist",
-      "#7 scatterplot",
-      "#8 Time",
-      "#9",
-      "Students performance in exams",
-      "netflix_titles"
+      "Matplotlib: histogram",
+      "Matplotlib: scatter qrafiki",
+      "Matplotlib: zaman qrafikləri",
+      "Matplotlib: əlavə qrafik nümunələri 2",
+      "Praktika: tələbə nəticələri",
+      "Praktika: Netflix filmləri"
      ],
      "lessons": [
       "M12-15",
@@ -1907,51 +2088,58 @@
      ],
      "items": [
       {
-       "name": "#6 Hist",
+       "name": "Matplotlib: histogram",
        "lessons": [
         "M12-15"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
+       "note": "",
        "files": [],
-       "authored": true
+       "authored": true,
+       "orig": "#6 Hist"
       },
       {
-       "name": "#7 scatterplot",
+       "name": "Matplotlib: scatter qrafiki",
        "lessons": [],
-       "note": "Bu mövzu «#6 Hist» dərsində izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «Matplotlib: histogram» dərsində izah olunur.",
+       "files": [],
+       "orig": "#7 scatterplot"
       },
       {
-       "name": "#8 Time",
+       "name": "Matplotlib: zaman qrafikləri",
        "lessons": [],
-       "note": "Bu mövzu «#6 Hist» dərsində izah olunur (Əlavə hazırlanmış material).",
-       "files": []
+       "note": "Bu mövzu «Matplotlib: histogram» dərsində izah olunur.",
+       "files": [],
+       "orig": "#8 Time"
       },
       {
-       "name": "#9",
+       "name": "Matplotlib: əlavə qrafik nümunələri 2",
        "lessons": [],
-       "note": "Orijinal notebook boşdur; dərs yazılmayıb.",
-       "files": []
+       "note": "Bu mövzu üçün ayrıca dərs yoxdur; əvvəlki qrafik dərslərinə baxın.",
+       "files": [],
+       "orig": "#9"
       },
       {
-       "name": "Students performance in exams",
+       "name": "Praktika: tələbə nəticələri",
        "lessons": [],
-       "note": "Orijinalda yalnız notebook var, CSV faylı ZIP-də yoxdur; əvəzinə aşağıdakı mini-layihə (öz uydurma datası ilə) hazırlanıb.",
-       "files": []
+       "note": "Bu mövzunun praktikası aşağıdakı mini-layihədə verilir.",
+       "files": [],
+       "orig": "Students performance in exams"
       },
       {
-       "name": "netflix_titles",
+       "name": "Praktika: Netflix filmləri",
        "lessons": [],
-       "note": "Orijinalda yalnız notebook var, CSV faylı ZIP-də yoxdur; əvəzinə aşağıdakı mini-layihə (öz uydurma datası ilə) hazırlanıb.",
-       "files": []
+       "note": "Bu mövzunun praktikası aşağıdakı mini-layihədə verilir.",
+       "files": [],
+       "orig": "netflix_titles"
       },
       {
        "name": "Mini-layihə: Mini Market satış analizi (Pandas + Matplotlib)",
        "lessons": [
         "M12-16"
        ],
-       "note": "Əlavə hazırlanmış material — orijinal ZIP-də bu mövzu üçün dərs yoxdur; sonradan hazırlanıb.",
-       "authored": true
+       "note": "",
+       "authored": true,
+       "orig": "Mini-layihə: Mini Market satış analizi (Pandas + Matplotlib)"
       }
      ],
      "folder": "Session 12 - 13",
@@ -1962,14 +2150,36 @@
      "gaps": [
       "Bölgü təxmindir; «#9» notebook-u boşdur"
      ],
-     "files": []
+     "files": [],
+     "orig_title": "Session 13"
     }
    ],
    "hiddenExtras": [
     "M05-12",
     "M05-13"
    ],
-   "extras": []
+   "extras": [],
+   "career": {
+    "skills": [
+     "Dəyişənlər, tiplər, şərtlər və dövrlərlə kiçik proqramlar yazıram",
+     "list, dict, set və tuple ilə işləyirəm",
+     "Funksiya yazıram və xətaları (try / except) idarə edirəm",
+     "NumPy ilə massiv hesablamaları aparıram",
+     "Pandas ilə datanı oxuyur, filtrləyir, təmizləyir və groupby ilə cəmləyirəm",
+     "Matplotlib ilə qrafik çəkib nəticəni şərh edirəm"
+    ],
+    "projects": [
+     "Mini Market satış analizi (Pandas + Matplotlib) — README ilə GitHub-da",
+     "CSV faylı oxuyub xülasə çıxaran skript",
+     "Açıq dataset üzərində təmizləmə və kəşfiyyat analizi (EDA) notebook-u"
+    ],
+    "interview": [
+     "list / tuple / set fərqini izah edə bilirəm",
+     "groupby ilə qrup hesablamasını sıfırdan yaza bilirəm",
+     "loc və iloc fərqini nümunə ilə izah edə bilirəm",
+     "Layihəmin məqsədini, metodunu və nəticəsini 2 dəqiqədə danışa bilirəm"
+    ]
+   }
   }
  ],
  "extras": {
