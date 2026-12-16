@@ -1,9 +1,9 @@
 {
- "appVersion": "0.10.0",
+ "appVersion": "0.10.1",
  "stage": "MVP-2 (yenidən qurulma)",
- "buildVersion": "8622c8d7d7aa",
+ "buildVersion": "ec5ff76a2e36",
  "contentVersion": "be6f6035eb01",
  "files": 30,
- "totalBytes": 2467170,
+ "totalBytes": 2475893,
  "warnings": []
 }

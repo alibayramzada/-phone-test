@@ -1,11 +1,11 @@
 {
- "appVersion": "0.10.0",
- "buildVersion": "8622c8d7d7aa",
+ "appVersion": "0.10.1",
+ "buildVersion": "ec5ff76a2e36",
  "files": [
   {
    "path": "app.config.json",
    "size": 1057,
-   "sha256": "d76cc3158fd79ce5f12b55ca368cb651f1f1b9bf4d9e0e86ec0309c3eb781648"
+   "sha256": "0e35ef074e13c1a8b7e222e69a26b55046f8f9582f97cb961e133a79555dbac2"
   },
   {
    "path": "assets/lab-py.js",
@@ -18,19 +18,19 @@
    "sha256": "486af137512bf483b34e6be18d0c9e7ab9ec2636f070d8bf313bee96724505f9"
   },
   {
-   "path": "assets/main-f4152f6a.js",
-   "size": 337600,
-   "sha256": "f4152f6af35c390e541190f66edee2f1aa46d13ca992c8e4be8396efb3dcfc89"
+   "path": "assets/main-2777485a.js",
+   "size": 344317,
+   "sha256": "2777485a3d00e052d75aa4ee8b94554cadf22614585441f98328c4786bdb154e"
   },
   {
-   "path": "assets/styles-a8f7f9ff.css",
-   "size": 25592,
-   "sha256": "a8f7f9ffc3cb1131b7112ca54de82853d6fc3326ac395f554a18f13aa1b0391b"
+   "path": "assets/styles-107b3c7a.css",
+   "size": 27598,
+   "sha256": "107b3c7a1b8e0ff3ad8e213bc6b512008fe90fdb03c511fd1b621d4253416d7e"
   },
   {
    "path": "build-info.json",
    "size": 188,
-   "sha256": "940ffb09bd6338e7995c30a0555b99557247e42db26c3ae781e039535371bb98"
+   "sha256": "ed57747f949219385b2f253a2fe6116f345e83029a0d1792c09663d7a7384fa6"
   },
   {
    "path": "content/M01.json",
@@ -80,7 +80,7 @@
   {
    "path": "content/index.json",
    "size": 12982,
-   "sha256": "d11ccad55458cda076251f347e2dc6045f2d19e6358021b67639a666cacdd500"
+   "sha256": "3d7d3b5c673d7fca2cde4183e6f30ea0ad041d0db0ece06bbb491dfbae25d092"
   },
   {
    "path": "datasets/D01_mini_retail.sql",
@@ -140,7 +140,7 @@
   {
    "path": "index.html",
    "size": 1173,
-   "sha256": "7bdf2dd4f365b9a5fc2891fc95849a549d1304bb44b758af6058f1736c448a60"
+   "sha256": "4d8c7e8914ec49eaa9da1606a82ac5016ee9bde29886797555d13ffe29624624"
   },
   {
    "path": "manifest.webmanifest",
@@ -354,7 +354,7 @@
   {
    "path": "sw.js",
    "size": 2813,
-   "sha256": "a22e33032c30264b9f389a2c3e0ea4309b2d5f43b8e718824d32aa04c4e1ab74"
+   "sha256": "94b0c6cc4cceb3a6f129ec0def6349c63fdb7c362584c72d92fa3fc18d5586b4"
   },
   {
    "path": "yoxla.html",
