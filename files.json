@@ -1,11 +1,11 @@
 {
- "appVersion": "0.8.0",
- "buildVersion": "32c2be7ff432",
+ "appVersion": "0.10.0",
+ "buildVersion": "8622c8d7d7aa",
  "files": [
   {
    "path": "app.config.json",
-   "size": 1056,
-   "sha256": "3930bb02e2b03bb12e6284e3471889fd4aff3274a1c62c0a4f1ce5d149d2d8b6"
+   "size": 1057,
+   "sha256": "d76cc3158fd79ce5f12b55ca368cb651f1f1b9bf4d9e0e86ec0309c3eb781648"
   },
   {
    "path": "assets/lab-py.js",
@@ -18,69 +18,69 @@
    "sha256": "486af137512bf483b34e6be18d0c9e7ab9ec2636f070d8bf313bee96724505f9"
   },
   {
-   "path": "assets/main-76c598d7.js",
-   "size": 337998,
-   "sha256": "76c598d73c9f57f2eb2661f1730239273b7015df3e2f3a4e71359583e00c36ab"
+   "path": "assets/main-f4152f6a.js",
+   "size": 337600,
+   "sha256": "f4152f6af35c390e541190f66edee2f1aa46d13ca992c8e4be8396efb3dcfc89"
   },
   {
-   "path": "assets/styles-ba1f5942.css",
-   "size": 21081,
-   "sha256": "ba1f5942896a7103d45d36a1aef884da5b81d3bda538c123387b71f05ad06225"
+   "path": "assets/styles-a8f7f9ff.css",
+   "size": 25592,
+   "sha256": "a8f7f9ffc3cb1131b7112ca54de82853d6fc3326ac395f554a18f13aa1b0391b"
   },
   {
    "path": "build-info.json",
-   "size": 187,
-   "sha256": "e450e5b057db8228734920cc65fefbb08e234f4dee7768e7b945fd6534ed141a"
+   "size": 188,
+   "sha256": "940ffb09bd6338e7995c30a0555b99557247e42db26c3ae781e039535371bb98"
   },
   {
    "path": "content/M01.json",
-   "size": 158844,
-   "sha256": "ea0bfc542888973130b0d71667a6775761cf654ab12ce8d9ce63a2d345dce235"
+   "size": 158071,
+   "sha256": "f98c8df9604d7c4fef6d111b0bd9ebd942d73ffc3844a4afde3160ac6f796af8"
   },
   {
    "path": "content/M02.json",
-   "size": 245626,
-   "sha256": "66eeae5a97b99d708f17f6c4f93e688f39891993e0d69b1514b0c42bcd28836e"
+   "size": 251190,
+   "sha256": "ced03dde0d36acf3e3a4f25dae897ff1b1bdf330521572326a909831862a938f"
   },
   {
    "path": "content/M03.json",
-   "size": 214943,
-   "sha256": "28072a9927881352300abe43909f6b85599e16b10149f58bca0af27cb43bb35c"
+   "size": 217837,
+   "sha256": "53fcd413a7682c2107f694971eac7ca2f7357c69ef0b508afd41982ddd81817c"
   },
   {
    "path": "content/M04.json",
-   "size": 345215,
-   "sha256": "955232108123375f1d3511c86acd190e9653ea49ba6a48d406ed8ce2556c7ad9"
+   "size": 350837,
+   "sha256": "d89e176397b085f69d2b0628cf55166860eae007a3ab7c2440dedc05b4bc5ecb"
   },
   {
    "path": "content/M05.json",
-   "size": 384624,
-   "sha256": "6ad64a07fba0e82b181c5f572abee0269e1282e9b4519018d9832d85792c11f0"
+   "size": 391802,
+   "sha256": "5fb7c1b7466d23a6e0691e16c29652c65ffc67de89162266f46c8a14cfbf550e"
   },
   {
    "path": "content/M10.json",
-   "size": 44345,
-   "sha256": "f8c32ba1b746d4d1ca4d4584bd3d65f808e6f5bbc826ae8de49d4acacbc8252b"
+   "size": 49021,
+   "sha256": "a46f8d9329440fdfc54b85c3445c22d4a778112c28d17cd83deb1932412b9615"
   },
   {
    "path": "content/M11.json",
-   "size": 277994,
-   "sha256": "977d9ca17d01027dfae52f133e9f285795b97322dfea62e5a35b0514e3807449"
+   "size": 282291,
+   "sha256": "d79c827ca855a541186daf28626bdb93bf3a3453a608c7f6004ad45c6adec200"
   },
   {
    "path": "content/M12.json",
-   "size": 163175,
-   "sha256": "b12d81cab51b05827b3bbb2676c8e12f3e0bb05e599b9ed8463ce7bd41127bad"
+   "size": 164511,
+   "sha256": "b6c1c49163c30ab2f9d4a4043fcab70ac2cc30ad707deb8659084d8bcf59d212"
   },
   {
    "path": "content/curriculum.json",
-   "size": 47838,
-   "sha256": "7ed5283b7f19691c75024b574eec4ec0bb27bc55c1af6a3cbafb23c2650bc338"
+   "size": 57266,
+   "sha256": "c65e1a59d08b6f34c77c46a5ba159879860c1b2c0393f1ebae8d2e86102f9c80"
   },
   {
    "path": "content/index.json",
-   "size": 12997,
-   "sha256": "6e75cf7bf3f25ff682fa146d31e7340f7845f0dc76a59850fb84ad10657cc5ba"
+   "size": 12982,
+   "sha256": "d11ccad55458cda076251f347e2dc6045f2d19e6358021b67639a666cacdd500"
   },
   {
    "path": "datasets/D01_mini_retail.sql",
@@ -140,7 +140,7 @@
   {
    "path": "index.html",
    "size": 1173,
-   "sha256": "52df6bc81ba3d7f728388e66933eec031255b0585417d63ccc401991475680e5"
+   "sha256": "7bdf2dd4f365b9a5fc2891fc95849a549d1304bb44b758af6058f1736c448a60"
   },
   {
    "path": "manifest.webmanifest",
@@ -354,7 +354,7 @@
   {
    "path": "sw.js",
    "size": 2813,
-   "sha256": "3aaada4454dd815aed986065c41d40b96bf2d719ed1e0d16766462010e789de4"
+   "sha256": "a22e33032c30264b9f389a2c3e0ea4309b2d5f43b8e718824d32aa04c4e1ab74"
   },
   {
    "path": "yoxla.html",
